@@ -1,0 +1,6 @@
+-- undo of mod_turtle_995_a_camps_and_props.sql
+SET NAMES utf8mb4;
+DELETE FROM `gameobject` WHERE `guid` BETWEEN 10070001 AND 10079999;
+DELETE FROM `waypoint_data` WHERE `id` BETWEEN 100700010 AND 100799990;
+DELETE FROM `creature_addon` WHERE `guid` BETWEEN 10070001 AND 10079999;
+DELETE FROM `creature` WHERE `guid` BETWEEN 10070001 AND 10079999;

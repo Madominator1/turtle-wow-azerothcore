@@ -1,0 +1,3 @@
+tools/turtle2ac/.build/
+__pycache__/
+*.pyc

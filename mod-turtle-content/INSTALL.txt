@@ -1,0 +1,172 @@
+mod-turtle-content - SIMPLE INSTALL (December 30, 2026)
+============================================================
+
+  You just want to PLAY?    Do PART 1.
+  You run the SERVER?       Do PART 2, then PART 1.
+
+
+============================================================
+PART 1: THE PLAYER
+============================================================
+You need WoW 3.3.5a, 32-bit. Best choice: the ChromieCraft HD client.
+
+1. Close the game.
+
+2. Open the  client  folder of this zip.
+   Copy these 3 files into the  Data  folder of your game:
+       patch-y.mpq
+       patch-z.mpq
+       patch-r.mpq
+   If Windows asks to replace, say yes.
+
+   >> Is there already a  patch-x.mpq  in your Data folder?
+      Then take the patch-z.mpq from  client\OPTION-CLIENT-HD
+
+3. Delete the  Cache  folder of your game, if there is one.
+
+4. Open the folder  client\WowTurtle_patcher
+   Copy  PATCHER_WowTurtle.bat  and  TurtlePatcher.ps1  next to  Wow.exe
+   Double-click  PATCHER_WowTurtle.bat
+
+5. Your server has the shop? Copy the folder
+       mod-turtle-shop\addon\TurtleShop
+   into the  Interface\AddOns  folder of your game.
+   In the game, type  /shop
+
+6. Play with  WowTurtle.exe   (not Wow.exe anymore)
+
+Done!
+
+
+IT DOES NOT WORK?
+
+- "Your login interface files are corrupt"
+  Nothing is broken. Start WowTurtle.exe, not Wow.exe.
+  If WowTurtle.exe says it too, do step 4 again.
+
+- "ERROR #134"
+  Your patches are mixed with old ones. Do steps 2 and 3 again.
+
+- Something else?
+  Copy  client\CHECK_CLIENT.bat  and  client\CheckClient.ps1
+  next to Wow.exe, then double-click  CHECK_CLIENT.bat
+  It tells you what to fix. It changes nothing in your game.
+
+- Client without HD: the game works with WowTurtle.exe, but player
+  Goblins have a wrong skin and some hair can be missing.
+
+
+============================================================
+PART 2: THE SERVER
+============================================================
+You need AzerothCore 3.3.5a, with its source code to build it.
+
+1. Close the server. Back up your  acore_world  database.
+   If you already have mod-turtle-content, keep the old folder
+   somewhere other than  modules
+
+2. Copy the 3 folders of the zip into the  modules  folder
+   of your AzerothCore source:
+       mod-turtle-content
+       mod-turtle-professions    (Turtle's professions, your choice)
+       mod-turtle-shop           (Turtle's shop, your choice)
+
+3. Run CMake again, then build as usual.
+
+4. Double-click
+       mod-turtle-content\server-data\INSTALLER-CARTES.bat
+   Type YES. If it cannot find your Data folder, paste its path.
+
+5. Start the server. The database updates itself.
+   The first start takes longer.
+
+Done! A problem? Look at  Errors.log
+
+
+============================================================
+CHOOSE WHAT YOU WANT
+============================================================
+Everything is in 3 files, in the settings folder of your server
+(configs\modules). You never open the database.
+
+    mod_turtle_content.conf        dungeons, raids, lands, difficulty
+    mod_turtle_shop.conf           the shop and its prices
+    mod_turtle_professions.conf    the professions
+
+You only see files ending in .conf.dist ?
+Copy each one and remove the  .dist  from the name.
+
+    1 = on     0 = off
+
+Each file has its guide at the top.
+After a change in mod_turtle_content.conf, restart the server.
+
+The shop: no article has a price yet. Nobody can buy anything
+until you write the prices in mod_turtle_shop.conf.
+
+
+============================================================
+TURTLE'S PROFESSIONS: YES OR NO
+============================================================
+In the settings folder of your server, open
+    modules\mod_turtle_professions.conf
+(you only see a .conf.dist ? copy it without the  .dist )
+
+    TurtleProfessions.Jewelcrafting = 1     jewelcrafting
+    TurtleProfessions.Survival = 1          survival and its trees
+    TurtleProfessions.Gardening = 1         gardening
+
+1 = yes     0 = no
+
+Save, then type  .reload config  in the game.
+That is all: no restart.
+
+
+============================================================
+YOU ALREADY HAD A VERSION?
+============================================================
+You had...                       Server            Players
+-----------------------------------------------------------------
+version 1                        do it all         do it all
+version 2 of Dec. 25 or 26       do it all         do it all
+version 2 of Dec. 27 to 30       do it all         do it all
+
+Do not skip step 3 (build) or step 4 (maps): both are new.
+
+
+============================================================
+LINUX
+============================================================
+Same steps. Only the double-clicks change. You need Python 3.
+Run these from the mod-turtle-content folder.
+
+Instead of PATCHER_WowTurtle.bat:
+    python3 client/WowTurtle_patcher/TurtlePatcher.py /path/to/game
+
+Instead of CHECK_CLIENT.bat:
+    python3 client/CheckClient.py /path/to/game
+
+Instead of INSTALLER-CARTES.bat (server closed):
+    python3 server-data/install_maps.py /path/to/Data
+
+Instead of ANNULER-CARTES.bat (server closed):
+    python3 server-data/install_maps.py --undo /path/to/Data
+
+/path/to/game is the folder with Wow.exe
+/path/to/Data is the DataDir of your worldserver.conf
+
+
+============================================================
+REMOVE EVERYTHING
+============================================================
+Player: delete the 3 patches from the Data folder, and WowTurtle.exe
+        Put your old patches back, if you had some.
+
+Server: close it, then double-click
+            server-data\ANNULER-CARTES.bat
+        Restore your backup of the acore_world database.
+        Remove the mod-turtle folders from modules, then rebuild.
+        (You had an older version? Put its folder back first.)
+
+
+More details: README.md

@@ -1,0 +1,310 @@
+[worldserver]
+
+########################################################################
+# mod-turtle-shop : THE PRICES OF THE SHOP
+########################################################################
+#
+# This file must be named  mod_turtle_shop.conf
+# (you only see mod_turtle_shop.conf.dist ? copy it without the .dist)
+#
+# HOW TO SET A PRICE
+#
+#   1. Find the article below. There is one line per article.
+#   2. Write the price after the = sign, in GOLD.
+#   3. Save, then type  .reload config  in the game (as game master) or in the server window.
+#
+#   TurtleShop.Mounts.IvoryTallstrider = 500                500 gold
+#   TurtleShop.Mounts.IvoryTallstrider = 0.50               50 silver
+#   TurtleShop.Mounts.IvoryTallstrider = quest 783          free, but quest 783 must be done
+#   TurtleShop.Mounts.IvoryTallstrider = exalted 72         free, but exalted with faction 72 (Stormwind)
+#   TurtleShop.Mounts.IvoryTallstrider = 500, revered 72    500 gold AND revered with Stormwind
+#   TurtleShop.Mounts.IvoryTallstrider = 500, level 40      500 gold AND level 40
+#   TurtleShop.Mounts.IvoryTallstrider = 0                  free for everybody
+#   TurtleShop.Mounts.IvoryTallstrider = off                taken out of the shop
+#   TurtleShop.Mounts.IvoryTallstrider =                    empty: shown, but nobody can buy it
+#
+# THE SAME PRICE FOR A WHOLE COUNTER
+#
+#   TurtleShop.Mounts.AllPrices = 500
+#   Every mount costs 500 gold. A line with its own price keeps its own price.
+#
+# TURN A COUNTER OFF :  TurtleShop.Mounts = 0        THE WHOLE SHOP OFF :  TurtleShop.Enable = 0
+#
+# Words you can use: quest, friendly, honored, revered, exalted, level. Separate them with a comma.
+# The number of a quest or of a faction is in its address on wowhead.com (quest=783, faction=72).
+# Factions: Stormwind 72, Ironforge 47, Darnassus 69, Gnomeregan 54, Exodar 930,
+#           Orgrimmar 76, Thunder Bluff 81, Undercity 68, Darkspear Trolls 530, Silvermoon 911.
+# A mistake in a line only closes that article. The server window says which line it is.
+# There is no real money anywhere in this module.
+#
+########################################################################
+# LES PRIX DE LA BOUTIQUE, EN FRANÇAIS
+########################################################################
+#
+# Ce fichier doit s'appeler  mod_turtle_shop.conf
+# (tu vois seulement mod_turtle_shop.conf.dist ? copie-le sans le .dist)
+#
+# POUR METTRE UN PRIX
+#
+#   1. Trouve l'article plus bas. Il y a une ligne par article.
+#   2. Écris le prix après le signe = , en pièces d'OR.
+#   3. Enregistre, puis tape  .reload config  dans le jeu (en maître de jeu) ou dans la fenêtre du serveur.
+#
+#   = 500                  500 pièces d'or
+#   = 0.50                 50 pièces d'argent (un point, pas une virgule)
+#   = quest 783            gratuit, mais il faut avoir fait la quête 783
+#   = exalted 72           gratuit, mais il faut être exalté avec la faction 72 (Hurlevent)
+#   = 500, revered 72      500 pièces d'or ET révéré avec Hurlevent
+#   = 500, level 40        500 pièces d'or ET niveau 40
+#   = 0                    gratuit pour tout le monde
+#   = off                  enlevé de la boutique
+#   =                      vide : montré, mais personne ne peut l'acheter
+#
+# LE MÊME PRIX POUR TOUT UN RAYON :  TurtleShop.Mounts.AllPrices = 500
+#   Une ligne qui a son propre prix garde son propre prix.
+# ÉTEINDRE UN RAYON :  TurtleShop.Mounts = 0        ÉTEINDRE TOUTE LA BOUTIQUE :  TurtleShop.Enable = 0
+#
+# friendly = amical, honored = honoré, revered = révéré, exalted = exalté, level = niveau, quest = quête.
+# Une erreur dans une ligne ferme seulement cet article. La fenêtre du serveur dit quelle ligne.
+#
+########################################################################
+
+TurtleShop.Enable = 1
+
+########################################################################
+# GAMEPLAY
+########################################################################
+
+TurtleShop.Gameplay                                   = 1
+TurtleShop.Gameplay.AllPrices                         =
+
+TurtleShop.Gameplay.LoremastersBackpack               =
+TurtleShop.Gameplay.PortablePocketDimension           =
+TurtleShop.Gameplay.MOLLERemoteMailTerminal           =
+TurtleShop.Gameplay.GoblinBrainwashingDevice          =
+TurtleShop.Gameplay.SummonAuctioneer                  =
+TurtleShop.Gameplay.MechanicalAuctioneer              =
+TurtleShop.Gameplay.FieldRepairBot75B                 =
+TurtleShop.Gameplay.ForwornMule                       =
+TurtleShop.Gameplay.CaravanKodo                       =
+TurtleShop.Gameplay.BlazingForgeKit                   =
+TurtleShop.Gameplay.TomeOfTacticalEscapeI             =
+
+########################################################################
+# GLYPHS
+########################################################################
+
+TurtleShop.Glyphs                                     = 1
+TurtleShop.Glyphs.AllPrices                           =
+
+TurtleShop.Glyphs.GlyphOfTheFrostsaber                =
+TurtleShop.Glyphs.GlyphOfTheIceBear                   =
+TurtleShop.Glyphs.GlyphOfTheFrostkin                  =
+TurtleShop.Glyphs.GlyphOfTheOrca                      =
+TurtleShop.Glyphs.GlyphOfStars                        =
+TurtleShop.Glyphs.GlyphOfTheForestStag                =
+TurtleShop.Glyphs.GlyphOfTheAutumnTreant              =
+TurtleShop.Glyphs.GlyphOfTheGoldenTreant              =
+TurtleShop.Glyphs.GlyphOfTheWitheredTreant            =
+
+########################################################################
+# MOUNTS
+########################################################################
+
+TurtleShop.Mounts                                     = 1
+TurtleShop.Mounts.AllPrices                           =
+
+TurtleShop.Mounts.IvoryTallstrider                    =
+TurtleShop.Mounts.BrownTallstrider                    =
+TurtleShop.Mounts.GrayTallstrider                     =
+TurtleShop.Mounts.TurquoiseTallstrider                =
+TurtleShop.Mounts.PinkTallstrider                     =
+TurtleShop.Mounts.RavenLord                           =
+TurtleShop.Mounts.LongForgottenHippogryph             =
+TurtleShop.Mounts.CenarionHippogryph                  =
+TurtleShop.Mounts.CloudwingHippogryph                 =
+TurtleShop.Mounts.MagicRooster                        =
+TurtleShop.Mounts.SpottedLeopard                      =
+TurtleShop.Mounts.TawnyLeopard                        =
+TurtleShop.Mounts.GoldenLeopard                       =
+TurtleShop.Mounts.StranglethornTiger                  =
+TurtleShop.Mounts.StripedDawnsaber                    =
+TurtleShop.Mounts.AncientFrostsaber                   =
+TurtleShop.Mounts.AncientNightsaber                   =
+TurtleShop.Mounts.AzureFrostsaber                     =
+TurtleShop.Mounts.ArmoredDawnsaber                    =
+TurtleShop.Mounts.AzureSpectralTiger                  =
+TurtleShop.Mounts.BlackZulianPanther                  =
+TurtleShop.Mounts.TamedRakShiri                       =
+TurtleShop.Mounts.WhiteUnicorn                        =
+TurtleShop.Mounts.ArmoredBlackSteed                   =
+TurtleShop.Mounts.ArmoredGreySteed                    =
+TurtleShop.Mounts.BlackDeathcharger                   =
+TurtleShop.Mounts.VermilionDeathcharger               =
+TurtleShop.Mounts.TwilightUnicorn                     =
+TurtleShop.Mounts.Zhevra                              =
+TurtleShop.Mounts.BrewfestRam                         =
+TurtleShop.Mounts.ArmoredBrewfestRam                  =
+TurtleShop.Mounts.AncientBlackRam                     =
+TurtleShop.Mounts.ShadowhornStag                      =
+TurtleShop.Mounts.BrewfestKodo                        =
+TurtleShop.Mounts.AncientBlackWolf                    =
+TurtleShop.Mounts.AncientRedWolf                      =
+TurtleShop.Mounts.HordeWorg                           =
+TurtleShop.Mounts.ArmoredIvoryRaptor                  =
+TurtleShop.Mounts.ArmoredVioletRaptor                 =
+TurtleShop.Mounts.ArmoredRedRaptor                    =
+TurtleShop.Mounts.ArmoredObsidianRaptor               =
+TurtleShop.Mounts.ArmoredBlackBear                    =
+TurtleShop.Mounts.ArmoredPurpleBear                   =
+TurtleShop.Mounts.ArmoredRedBear                      =
+TurtleShop.Mounts.ArmoredFrostmaneBear                =
+TurtleShop.Mounts.BigBlizzardBear                     =
+TurtleShop.Mounts.DarkmoonDancingBear                 =
+TurtleShop.Mounts.BigTurtleWoWBear                    =
+TurtleShop.Mounts.BlackSpectralTiger                  =
+TurtleShop.Mounts.GreenSpectralTiger                  =
+TurtleShop.Mounts.ArmoredIceRaptor                    =
+TurtleShop.Mounts.ScarletCharger                      =
+TurtleShop.Mounts.BrownZhevra                         =
+TurtleShop.Mounts.Twilight                            =
+TurtleShop.Mounts.HappyDalaranCloud                   =
+TurtleShop.Mounts.TurboChargedFlyingMachine           =
+TurtleShop.Mounts.CelestialSteed                      =
+TurtleShop.Mounts.Invincible                          =
+TurtleShop.Mounts.CrimsonSpectralTiger                =
+
+########################################################################
+# COMPANIONS
+########################################################################
+
+TurtleShop.Companions                                 = 1
+TurtleShop.Companions.AllPrices                       =
+
+TurtleShop.Companions.DiabloStone                     =
+TurtleShop.Companions.PandaCollar                     =
+TurtleShop.Companions.Murky                           =
+TurtleShop.Companions.BoneGolem                       =
+TurtleShop.Companions.MoonkinHatchling                =
+TurtleShop.Companions.AzureWhelpling                  =
+TurtleShop.Companions.KirinTorFamiliar                =
+TurtleShop.Companions.Poley                           =
+TurtleShop.Companions.FrostwolfGhostpup               =
+TurtleShop.Companions.TeldrassilSproutling            =
+TurtleShop.Companions.PhoenixHatchling                =
+TurtleShop.Companions.SpectralFaeling                 =
+TurtleShop.Companions.DalaranCloudFamiliar            =
+TurtleShop.Companions.SpectralCub                     =
+TurtleShop.Companions.Pengu                           =
+TurtleShop.Companions.Glitterwing                     =
+TurtleShop.Companions.LilKT                           =
+TurtleShop.Companions.CoreHoundPup                    =
+TurtleShop.Companions.LilRagnaros                     =
+TurtleShop.Companions.SunfireFox                      =
+TurtleShop.Companions.TangerineWindSerpent            =
+TurtleShop.Companions.DarkWindSerpent                 =
+TurtleShop.Companions.EmeraldWindSerpent              =
+TurtleShop.Companions.AzureWindSerpent                =
+TurtleShop.Companions.CrimsonSabercatCub              =
+TurtleShop.Companions.AllianceLionCub                 =
+TurtleShop.Companions.Spot                            =
+TurtleShop.Companions.TwilightPaws                    =
+TurtleShop.Companions.BlackPantherCub                 =
+TurtleShop.Companions.Tawny                           =
+TurtleShop.Companions.NightsaberCub                   =
+TurtleShop.Companions.SnowCub                         =
+TurtleShop.Companions.StangletornTigerCub             =
+TurtleShop.Companions.FrostsaberCub                   =
+TurtleShop.Companions.CheetahCub                      =
+TurtleShop.Companions.Chestnut                        =
+
+########################################################################
+# FASHION
+########################################################################
+
+TurtleShop.Fashion                                    = 1
+TurtleShop.Fashion.AllPrices                          =
+
+TurtleShop.Fashion.TabardOfTheMidsummerSolstice       =
+TurtleShop.Fashion.TabardOfSummerFlames               =
+TurtleShop.Fashion.TabardOfFrost                      =
+TurtleShop.Fashion.TabardOfFlame                      =
+TurtleShop.Fashion.TabardOfVoid                       =
+TurtleShop.Fashion.TabardOfNature                     =
+TurtleShop.Fashion.TabardOfArcane                     =
+TurtleShop.Fashion.TabardOfBrilliance                 =
+TurtleShop.Fashion.TabardOfFury                       =
+TurtleShop.Fashion.DarkmoonFaireTabard                =
+TurtleShop.Fashion.TabardOfTheScourge                 =
+TurtleShop.Fashion.StromgardeTabard                   =
+TurtleShop.Fashion.TabardOfTheCrimsonLegion           =
+TurtleShop.Fashion.HillsbradTabard                    =
+TurtleShop.Fashion.BlackMageweaveTabard               =
+TurtleShop.Fashion.RedMageweaveTabard                 =
+TurtleShop.Fashion.GoldMageweaveTabard                =
+TurtleShop.Fashion.SindoreiTabard                     =
+TurtleShop.Fashion.VioletEyeTabard                    =
+TurtleShop.Fashion.IllidariTabard                     =
+TurtleShop.Fashion.JainaProudmooreRobe                =
+TurtleShop.Fashion.GilneanArchmageRobe                =
+TurtleShop.Fashion.StormwindArchmageRobe              =
+TurtleShop.Fashion.TirisfalArchmageRobe               =
+TurtleShop.Fashion.ScarletArchmageRobe                =
+TurtleShop.Fashion.KulTirasArchmageRobe               =
+TurtleShop.Fashion.DalaranArchmageRobe                =
+TurtleShop.Fashion.LordaeronArchmageRobe              =
+TurtleShop.Fashion.TheramoreArchmageRobe              =
+TurtleShop.Fashion.RobesOfTheLotusPond                =
+TurtleShop.Fashion.RobesOfSpring                      =
+TurtleShop.Fashion.YearOfTheDragonRobes               =
+TurtleShop.Fashion.TraditionalNewYearRobes            =
+TurtleShop.Fashion.PeachGardenRobes                   =
+TurtleShop.Fashion.BloomingWisteriaRobes              =
+TurtleShop.Fashion.MidnightStarGown                   =
+TurtleShop.Fashion.EveningStarGown                    =
+TurtleShop.Fashion.TwilightStarGown                   =
+TurtleShop.Fashion.DuskStarGown                       =
+TurtleShop.Fashion.DawnStarGown                       =
+TurtleShop.Fashion.MorningStarGown                    =
+TurtleShop.Fashion.SilverStarSandals                  =
+TurtleShop.Fashion.IllidariWarbrands                  =
+TurtleShop.Fashion.CrimsonWarbrands                   =
+TurtleShop.Fashion.VoidboundWarbrands                 =
+TurtleShop.Fashion.NetherforgedWarbrands              =
+TurtleShop.Fashion.RomanticRedCorsetDress             =
+TurtleShop.Fashion.RomanticPinkCorsetDress            =
+TurtleShop.Fashion.ApparelOfTheBells                  =
+TurtleShop.Fashion.JingleBelleFrock                   =
+TurtleShop.Fashion.RobesOfTheMoonlessNight            =
+
+########################################################################
+# ILLUSIONS
+########################################################################
+
+TurtleShop.Illusions                                  = 1
+TurtleShop.Illusions.AllPrices                        =
+
+TurtleShop.Illusions.TomeOfDisguiseWorgen             =
+TurtleShop.Illusions.TomeOfDisguiseGhost              =
+TurtleShop.Illusions.TomeOfDisguiseBanshee            =
+TurtleShop.Illusions.TomeOfDisguiseSuccubus           =
+TurtleShop.Illusions.TomeOfDisguiseWraith             =
+TurtleShop.Illusions.TomeOfDisguiseGnoll              =
+TurtleShop.Illusions.TomeOfDisguiseFurbolg            =
+TurtleShop.Illusions.TomeOfDisguisePandaren           =
+TurtleShop.Illusions.TomeOfDisguiseScourgeWarrior     =
+TurtleShop.Illusions.TomeOfDisguiseSatyr              =
+TurtleShop.Illusions.TomeOfDisguiseTwoHeadedOgre      =
+TurtleShop.Illusions.TomeOfDisguiseFelguard           =
+TurtleShop.Illusions.TomeOfDisguisePrismaticDragonkin =
+TurtleShop.Illusions.TomeOfDisguiseChromaticDragonkin =
+TurtleShop.Illusions.TomeOfDisguiseInfiniteDragonkin  =
+TurtleShop.Illusions.TomeOfDisguiseBronzeDragonkin    =
+TurtleShop.Illusions.TomeOfDisguiseBlueDragonkin      =
+TurtleShop.Illusions.TomeOfDisguiseMurloc             =
+TurtleShop.Illusions.TomeOfDisguiseGilneanWorgen      =
+TurtleShop.Illusions.TomeOfDisguiseZombie             =
+TurtleShop.Illusions.TomeOfDisguiseGhoul              =
+TurtleShop.Illusions.TomeOfDisguiseScourgeMage        =
+TurtleShop.Illusions.TomeOfDisguiseDryad              =
+TurtleShop.Illusions.TomeOfDisguiseIncubus            =

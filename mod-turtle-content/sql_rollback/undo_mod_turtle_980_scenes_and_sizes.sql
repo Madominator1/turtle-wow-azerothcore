@@ -1,0 +1,21 @@
+-- Undo of mod_turtle_980_scenes_and_sizes.sql
+UPDATE `smart_scripts` SET `action_param2`=0,`action_param3`=2,`target_type`=0 WHERE `source_type`=0 AND `action_type`=80 AND `entryorguid`=90974 AND `id`=0;
+UPDATE `smart_scripts` SET `target_type`=0 WHERE `source_type`=0 AND `action_type`=80 AND `entryorguid`=51567 AND `id`=13;
+UPDATE `smart_scripts` SET `action_param2`=0,`action_param3`=0,`target_type`=0 WHERE `source_type`=0 AND `action_type`=80 AND `entryorguid`=12336 AND `id`=100;
+UPDATE `smart_scripts` SET `target_type`=0 WHERE `source_type`=9 AND ((`entryorguid`=5156700 AND `id`=3) OR (`entryorguid`=1233600 AND `id`=4));
+UPDATE `creature_template_model` SET `DisplayScale`=1.7 WHERE `CreatureID`=61246 AND `CreatureDisplayID`=10709;
+UPDATE `creature_template_model` SET `DisplayScale`=1.5 WHERE `CreatureID`=61249 AND `CreatureDisplayID`=10795;
+UPDATE `creature_template_model` SET `DisplayScale`=1.3 WHERE `CreatureID`=61250 AND `CreatureDisplayID`=10794;
+UPDATE `creature_template_model` SET `DisplayScale`=1.6 WHERE `CreatureID`=61339 AND `CreatureDisplayID`=2879;
+UPDATE `creature_template_model` SET `DisplayScale`=1.6 WHERE `CreatureID`=61339 AND `CreatureDisplayID`=41013;
+UPDATE `creature_template_model` SET `DisplayScale`=1.7 WHERE `CreatureID`=61402 AND `CreatureDisplayID`=11266;
+UPDATE `creature_template_model` SET `DisplayScale`=1.3 WHERE `CreatureID`=62246 AND `CreatureDisplayID`=681;
+UPDATE `creature_template_model` SET `DisplayScale`=1.4 WHERE `CreatureID`=62349 AND `CreatureDisplayID`=4920;
+UPDATE `creature_template_model` SET `DisplayScale`=1.4 WHERE `CreatureID`=62654 AND `CreatureDisplayID`=480;
+UPDATE `creature_template_model` SET `DisplayScale`=1.5 WHERE `CreatureID`=63001 AND `CreatureDisplayID`=11262;
+UPDATE `creature_template_model` SET `DisplayScale`=1.7 WHERE `CreatureID`=63002 AND `CreatureDisplayID`=11257;
+UPDATE `creature_template_model` SET `DisplayScale`=1.4 WHERE `CreatureID`=63004 AND `CreatureDisplayID`=11293;
+UPDATE `creature_template_model` SET `DisplayScale`=1.4 WHERE `CreatureID`=63009 AND `CreatureDisplayID`=11293;
+UPDATE `creature_template_model` SET `DisplayScale`=1.6 WHERE `CreatureID`=63037 AND `CreatureDisplayID`=2078;
+UPDATE `creature_template_model` SET `DisplayScale`=1.6 WHERE `CreatureID`=91851 AND `CreatureDisplayID`=11545;
+UPDATE `creature_template_model` SET `DisplayScale`=1.5 WHERE `CreatureID`=92159 AND `CreatureDisplayID`=11293;

@@ -1,0 +1,31 @@
+-- undo of mod_turtle_993_e_karazhan_crypt_world.sql
+SET NAMES utf8mb4;
+DELETE FROM `creature_loot_template` WHERE `Entry` IN (91910,91916,91917,91919,91920,91928,91929,92935,2000417);
+DELETE FROM `reference_loot_template` WHERE `Entry` IN (10000166,10000189,10000192,10000205,10000257,10000545,10000600,10000631,10000639,10000915,10001169,10001305,10001367);
+DELETE FROM `gameobject_loot_template` WHERE `Entry`=379545;
+DELETE FROM `gameobject` WHERE `guid` BETWEEN 10030001 AND 10030999;
+DELETE FROM `gameobject_template_addon` WHERE `entry` IN (9995340,9995341,177300,9995342,9995343,9995344,9995345,9995346,9995347,177310,177312,9995348,9995349,9995350,379545,2001893,2002178,2002179,2002298,2004831,2006634,2006662,2009036,2010345);
+DELETE FROM `gameobject_template` WHERE `entry` IN (9995340,9995341,177300,9995342,9995343,9995344,9995345,9995346,9995347,177310,177312,9995348,9995349,9995350,379545,2001893,2002178,2002179,2002298,2004831,2006634,2006662,2009036,2010345);
+DELETE FROM `waypoint_data` WHERE `id` BETWEEN 100300010 AND 100309990;
+DELETE FROM `creature_addon` WHERE `guid` BETWEEN 10030001 AND 10030999;
+DELETE FROM `creature` WHERE `guid` BETWEEN 10030001 AND 10030999;
+DELETE FROM `creature_text` WHERE `CreatureID` IN (92935,60606,60607);
+UPDATE `creature_template` SET `AIName`='' WHERE `entry` IN (60606,60607);
+DELETE FROM `smart_scripts` WHERE `source_type`=9 AND `entryorguid` IN (6060600,6060700);
+DELETE FROM `smart_scripts` WHERE `source_type`=0 AND `entryorguid` IN (60606,60607,91910,91911,91912,91913,91915,91916,91917,91918,91919,91920,91922,91923,91925,91926,91928,91929,91930,91932,92935);
+DELETE FROM `mod_turtle_creature_damage` WHERE `map`=800;
+DELETE FROM `creature_template_model` WHERE `CreatureID`=9995310;
+DELETE FROM `creature_template` WHERE `entry`=9995310;
+DELETE FROM `creature_immunities` WHERE `ID` IN (59993,60344,60345,91910,91911,91912,91913,91915,91916,91917,91918,91919,91920,91922,91923,91925,91926,91927,91928,91929,91930,91931,91932,92935);
+DELETE FROM `creature_equip_template` WHERE `CreatureID` IN (59993,60344,60345,91910,91911,91912,91913,91915,91916,91917,91918,91919,91920,91922,91923,91925,91926,91927,91928,91929,91930,91931,91932,92935);
+DELETE FROM `creature_template_resistance` WHERE `CreatureID` IN (59993,60344,60345,91910,91911,91912,91913,91915,91916,91917,91918,91919,91920,91922,91923,91925,91926,91927,91928,91929,91930,91931,91932,92935);
+DELETE FROM `creature_template_addon` WHERE `entry` IN (59993,60344,60345,91910,91911,91912,91913,91915,91916,91917,91918,91919,91920,91922,91923,91925,91926,91927,91928,91929,91930,91931,91932,92935);
+DELETE FROM `creature_template_movement` WHERE `CreatureId` IN (59993,60344,60345,91910,91911,91912,91913,91915,91916,91917,91918,91919,91920,91922,91923,91925,91926,91927,91928,91929,91930,91931,91932,92935);
+INSERT INTO `creature_template_movement` (`CreatureId`,`Ground`,`Swim`,`Flight`,`Rooted`,`Chase`,`Random`,`InteractionPauseTimer`) VALUES
+(59993,1,0,0,0,0,0,NULL);
+DELETE FROM `creature_template_model` WHERE `CreatureID` IN (59993,60344,60345,91910,91911,91912,91913,91915,91916,91917,91918,91919,91920,91922,91923,91925,91926,91927,91928,91929,91930,91931,91932,92935);
+INSERT INTO `creature_template_model` (`CreatureID`,`Idx`,`CreatureDisplayID`,`DisplayScale`,`Probability`,`VerifiedBuild`) VALUES
+(59993,0,146,0.9,1,0);
+DELETE FROM `creature_template` WHERE `entry` IN (59993,60344,60345,91910,91911,91912,91913,91915,91916,91917,91918,91919,91920,91922,91923,91925,91926,91927,91928,91929,91930,91931,91932,92935);
+INSERT INTO `creature_template` (`entry`,`difficulty_entry_1`,`difficulty_entry_2`,`difficulty_entry_3`,`KillCredit1`,`KillCredit2`,`name`,`subname`,`IconName`,`gossip_menu_id`,`minlevel`,`maxlevel`,`exp`,`faction`,`npcflag`,`speed_walk`,`speed_run`,`speed_swim`,`speed_flight`,`detection_range`,`rank`,`dmgschool`,`DamageModifier`,`BaseAttackTime`,`RangeAttackTime`,`BaseVariance`,`RangeVariance`,`unit_class`,`unit_flags`,`unit_flags2`,`dynamicflags`,`family`,`type`,`type_flags`,`lootid`,`pickpocketloot`,`skinloot`,`PetSpellDataId`,`VehicleId`,`mingold`,`maxgold`,`AIName`,`MovementType`,`HoverHeight`,`HealthModifier`,`ManaModifier`,`ArmorModifier`,`ExperienceModifier`,`RacialLeader`,`movementId`,`RegenHealth`,`CreatureImmunitiesId`,`flags_extra`,`ScriptName`,`VerifiedBuild`) VALUES
+(59993,0,0,0,0,0,'The Lost',NULL,NULL,0,60,60,0,14,0,0.888888,1.14286,1,1,20,0,5,0.465,2000,2000,1,1,1,0,2048,0,0,6,0,0,0,0,0,0,0,0,'SmartAI',0,1,1.1,1,0.884,1,0,0,1,0,0,'',0);

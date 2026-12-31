@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: Turtle Shop
+## Title-frFR: Boutique Turtle
+## Notes: The shop window of Turtle WoW: gold, reputation or quests, never real money. /shop
+## Notes-frFR: La fenêtre de la boutique de Turtle WoW : or, réputation ou quêtes, jamais d'argent réel. /boutique
+## SavedVariables: TURTLESHOP_PREVIEW
+Poses.lua
+TurtleShop.xml
+TurtleShop.lua

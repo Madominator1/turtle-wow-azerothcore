@@ -1,0 +1,75 @@
+-- mod-turtle-content : apparences de la Tower of Karazhan
+SET NAMES utf8mb4;
+DELETE FROM `creaturemodeldata_dbc` WHERE `ID` BETWEEN 3780 AND 3789;
+INSERT INTO `creaturemodeldata_dbc` (`ID`,`Flags`,`ModelName`,`SizeClass`,`ModelScale`,`BloodID`,`FootprintTextureID`,`FootprintTextureLength`,`FootprintTextureWidth`,`FootprintParticleScale`,`FoleyMaterialID`,`FootstepShakeSize`,`DeathThudShakeSize`,`SoundID`,`CollisionWidth`,`CollisionHeight`,`MountHeight`,`GeoBoxMinX`,`GeoBoxMinY`,`GeoBoxMinZ`,`GeoBoxMaxX`,`GeoBoxMaxY`,`GeoBoxMaxZ`,`WorldEffectScale`,`AttachedEffectScale`,`MissileCollisionRadius`,`MissileCollisionPush`,`MissileCollisionRaise`) VALUES
+(3780,0,'Creature\\Shade\\ShadeWhite.mdx',0,1,0,-1,0,0,0,0,0,0,2143,0,0,0,-3.286099,-3.246132,-2.384521,3.200243,2.568508,4.788074,1,1,0,0,0),
+(3781,0,'Creature\\WorgenDemonMage\\WorgenDemonMage.mdx',1,1,1,7,18,12,1,0,0,0,44,1.111,2.126,0,-0.7412089,-1.141269,0.0009212932,0.6720684,0.9581476,2.518775,1,1,0,0,0),
+(3782,3,'Creature\\Anomalus\\Anomalus.mdx',1,1,3,-1,18,12,1,0,0,0,368,0.6944,2.083,0,-0.6392205,-1.125719,0.470361,0.7368723,1.101554,2.734804,1,1,0,0,0),
+(3783,3,'Creature\\ElementalEarth\\ElementalFel.mdx',1,1,1,3,18,12,1,0,0,0,69,0.6944,2.083,0,-1.593574,-2.296254,-0.1308678,1.327781,2.177905,3.638408,1,1,0,0,0),
+(3784,3,'Creature\\ElementalEarth\\ElementalFelBoss.mdx',2,4.5,1,3,18,12,1,0,0,0,69,0.6944,2.083,0,-7.072676,-6.01405,-0.4856108,2.061884,4.266349,3.65242,1,1,0,0,0),
+(3785,0,'Creature\\DragonFootSoldier\\DragonFootSoldierBoss.mdx',1,1,0,1,18,12,1,0,0,10,1808,0.6944,2.083,0,-1.570472,-1.155343,0.005122085,2.508429,3.030009,4.613804,1,1,0,0,0),
+(3786,2,'Creature\\KarazhanChessBoss\\ChessBossKing.mdx',2,1,3,4,18,12,1,0,0,0,1008,0.6944,2.083,0,-0.5112261,-0.568722,-0.0006712407,0.7304869,0.5696518,2.026207,1,1,0,0,0),
+(3787,2,'Creature\\KarazhanChessBoss\\ChessBossBishop.mdx',2,1,3,4,18,12,1,0,0,0,1008,0.6944,2.083,0,-0.490191,-0.5207157,-0.0006712407,0.3339701,0.5100404,2.054903,1,1,0,0,0),
+(3788,2,'Creature\\KarazhanChessBoss\\ChessBossKnight.mdx',2,1,3,4,18,12,1,0,0,0,1008,0.6944,2.083,0,-1.687682,-0.6437051,-0.001021273,2.033377,0.5722858,3.233894,1,1,0,0,0),
+(3789,2,'Creature\\KarazhanChessBoss\\ChessBossRook.mdx',2,1,3,4,18,12,1,0,0,0,1008,0.6944,2.083,0,-0.6153752,-0.4898354,-0.0006712407,0.4762911,0.5344655,2.002965,1,1,0,0,0);
+DELETE FROM `creaturedisplayinfoextra_dbc` WHERE `ID` BETWEEN 24255 AND 24261;
+INSERT INTO `creaturedisplayinfoextra_dbc` (`ID`,`DisplayRaceID`,`DisplaySexID`,`SkinID`,`FaceID`,`HairStyleID`,`HairColorID`,`FacialHairID`,`NPCItemDisplay1`,`NPCItemDisplay2`,`NPCItemDisplay3`,`NPCItemDisplay4`,`NPCItemDisplay5`,`NPCItemDisplay6`,`NPCItemDisplay7`,`NPCItemDisplay8`,`NPCItemDisplay9`,`NPCItemDisplay10`,`NPCItemDisplay11`,`Flags`,`BakeName`) VALUES
+(24255,1,1,3,4,5,9,1,0,0,31091,22728,28372,34254,29078,0,0,3506,0,0,'Amaldea.blp'),
+(24256,1,1,3,11,6,2,1,31421,8975,33190,8976,0,8978,20636,0,0,0,0,0,'Dominique.blp'),
+(24257,1,1,7,0,1,3,6,0,29732,8041,25002,2970,168697,8320,0,0,0,0,0,'Arseid.blp'),
+(24258,1,0,2,1,6,1,1,0,0,29032,24091,8511,13117,24223,0,0,0,0,0,'Filius.blp'),
+(24259,1,0,4,1,7,6,4,15932,0,12266,7534,0,5717,10080,0,0,0,0,0,'Horatio.blp'),
+(24260,1,0,3,4,6,0,8,0,9517,12279,31233,4547,4603,3055,0,0,0,0,0,'Wilbert.blp'),
+(24261,1,0,2,8,1,3,2,29728,0,23651,5623,8551,14655,16820,0,0,0,0,0,'Winston.blp');
+DELETE FROM `creaturedisplayinfo_dbc` WHERE `ID` BETWEEN 41060 AND 41083;
+INSERT INTO `creaturedisplayinfo_dbc` (`ID`,`ModelID`,`SoundID`,`ExtendedDisplayInfoID`,`CreatureModelScale`,`CreatureModelAlpha`,`TextureVariation_1`,`TextureVariation_2`,`TextureVariation_3`,`PortraitTextureName`,`BloodLevel`,`BloodID`,`NPCSoundID`,`ParticleColorID`,`CreatureGeosetData`,`ObjectEffectPackageID`) VALUES
+(41060,3780,0,0,1.15,255,'ShadeSkinLight','','','',0,0,0,0,0,0),
+(41061,3553,0,0,1.3,255,'WorgenMageSkinWhiteGreen','','','',0,0,0,0,0,0),
+(41062,50,0,24255,1,255,'','','','',0,0,46,0,0,0),
+(41063,50,0,24256,1,255,'','','','',0,0,46,0,0,0),
+(41064,50,0,24257,1,255,'','','','',0,0,46,0,0,0),
+(41065,49,0,24258,1,255,'','','','',0,0,50,0,0,0),
+(41066,49,0,24259,1,255,'','','','',0,0,50,0,0,0),
+(41067,49,0,24260,1,255,'','','','',0,0,50,0,0,0),
+(41068,49,0,24261,1,255,'','','','',0,0,50,0,0,0),
+(41069,3781,0,0,1,255,'WorgenDemonMage','','','',1,0,0,0,0,0),
+(41070,29,0,0,1,255,'LostOne_SkinOutland3','LostOne_Skullbag','DarkRed_Glow2','',1,0,0,0,0,0),
+(41071,29,0,0,1,255,'LostOne_SkinOutland4','LostOne_Skullbag','DarkRed_Glow2','',1,0,0,0,0,0),
+(41072,29,0,0,1,255,'LostOne_SkinOutland4','LostOne_Skullbag','Yellow_Glow2','',1,0,0,0,0,0),
+(41073,2395,0,0,1,255,'LordKruulSkin','LordKruulWingSkin','','',0,0,0,0,0,0),
+(41074,3782,0,0,3.5,200,'Anomalus','','','',0,0,0,0,0,0),
+(41075,3783,0,0,1,255,'RockElementalSkinFel','','','',1,0,0,0,0,0),
+(41076,3784,0,0,1,255,'RockElementalSkinFelBoss','','','',1,0,0,0,0,0),
+(41077,3785,0,0,4.5,255,'DragonFootSoldierSkinBoss','','','',1,0,0,0,0,0),
+(41078,373,0,0,1.5,255,'OwlRuby','','','',0,0,0,0,0,0),
+(41079,3786,0,0,1,255,'KingBodyStone','ChessBossTextureStone','','',0,0,0,0,0,0),
+(41080,3787,0,0,1,255,'BishopBodyStone','ChessBossTextureStone','','',0,0,0,0,0,0),
+(41081,3788,0,0,1,255,'KnightBodyStone','ChessBossTextureStone','WarhorseStone','',0,0,0,0,0,0),
+(41082,3789,0,0,1,255,'RookBodyStone','ChessBossTextureStone','','',0,0,0,0,0,0),
+(41083,24,0,0,1,255,'InfernalSkinRed','','','',1,0,0,0,0,0);
+DELETE FROM `creature_model_info` WHERE `DisplayID` IN (41060,41061,41062,41063,41064,41065,41066,41067,41068,41069,41070,41071,41072,41073,41074,41075,41076,41077,41078,41079,41080,41081,41082,41083);
+INSERT INTO `creature_model_info` (`DisplayID`,`BoundingRadius`,`CombatReach`,`Gender`,`DisplayID_Other_Gender`) VALUES
+(41060,1.5,1.5,2,0),
+(41061,1.5,1.5,2,0),
+(41062,0,0,1,0),
+(41063,0,0,1,0),
+(41064,0,0,1,0),
+(41065,1.5,1.5,0,0),
+(41066,0,0,0,0),
+(41067,0,0,0,0),
+(41068,0,0,0,0),
+(41069,1.5,1.5,2,0),
+(41070,0,0,0,0),
+(41071,0,0,0,0),
+(41072,0,0,0,0),
+(41073,1.5,1.5,2,0),
+(41074,1.5,1.5,2,0),
+(41075,1.5,1.5,2,0),
+(41076,1.5,1.5,2,0),
+(41077,1.5,1.5,2,0),
+(41078,1.5,1.5,2,0),
+(41079,1.5,1.5,2,0),
+(41080,1.5,1.5,2,0),
+(41081,1.5,1.5,2,0),
+(41082,1.5,1.5,2,0),
+(41083,1.5,1.5,2,0);

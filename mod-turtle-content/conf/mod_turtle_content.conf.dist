@@ -1,0 +1,299 @@
+[worldserver]
+
+########################################################################
+# mod-turtle-content : EVERYTHING YOU CAN TURN ON OR OFF
+########################################################################
+#
+#   1 = on      0 = off
+#
+#   1. This file must be named  mod_turtle_content.conf
+#      (you only see mod_turtle_content.conf.dist ? copy it without the .dist)
+#   2. Change the number after the = sign.
+#   3. Save, then restart the server.
+#
+# You never have to open the database.
+#
+# - A dungeon or a raid that is off: nobody can enter it (game masters still can).
+# - A land that is off: the creatures, the people and the objects of Turtle WoW leave it.
+#   The new lands stay on the map, but empty. The ground and the buildings never change.
+# - Quests that end in a place that is off are not offered any more.
+# - Turn it on again: everything comes back. The characters lose nothing.
+#
+# The shop and the professions have their own files:
+#   mod_turtle_shop.conf   and   mod_turtle_professions.conf
+#
+########################################################################
+# EN FRANÇAIS : TOUT CE QUE TU PEUX ALLUMER OU ÉTEINDRE
+########################################################################
+#
+#   1 = allumé      0 = éteint
+#
+#   1. Ce fichier doit s'appeler  mod_turtle_content.conf
+#      (tu vois seulement mod_turtle_content.conf.dist ? copie-le sans le .dist)
+#   2. Change le chiffre après le signe = .
+#   3. Enregistre, puis redémarre le serveur.
+#
+# Tu n'as jamais besoin d'ouvrir la base de données.
+#
+# - Un donjon ou un raid éteint : personne ne peut y entrer (sauf les maîtres de jeu).
+# - Une région éteinte : les créatures, les personnages et les objets de Turtle WoW la quittent.
+#   Les nouvelles terres restent sur la carte, mais vides. Le sol et les bâtiments ne changent jamais.
+# - Les quêtes qui finissent dans un endroit éteint ne sont plus proposées.
+# - Tu rallumes : tout revient. Les personnages ne perdent rien.
+#
+# La boutique et les métiers ont leur propre fichier :
+#   mod_turtle_shop.conf   et   mod_turtle_professions.conf
+#
+########################################################################
+
+########################################################################
+# DUNGEONS AND RAIDS   (Health and Damage of the monsters: 1 = like Turtle WoW, 0.5 = half, 2 = double)
+# DONJONS ET RAIDS      (Health = vie, Damage = dégâts des monstres : 1 = comme Turtle WoW, 0.5 = moitié, 2 = double)
+########################################################################
+
+# dungeon / donjon
+TurtleContent.Dungeon.BlackMorass                 = 1
+TurtleContent.Dungeon.BlackMorass.Health          = 1
+TurtleContent.Dungeon.BlackMorass.Damage          = 1
+
+# dungeon / donjon
+TurtleContent.Dungeon.CrescentGrove               = 1
+TurtleContent.Dungeon.CrescentGrove.Health        = 1
+TurtleContent.Dungeon.CrescentGrove.Damage        = 1
+
+# dungeon / donjon
+TurtleContent.Dungeon.DragonmawRetreat            = 1
+TurtleContent.Dungeon.DragonmawRetreat.Health     = 1
+TurtleContent.Dungeon.DragonmawRetreat.Damage     = 1
+
+# dungeon / donjon
+TurtleContent.Dungeon.FrostmaneHollow             = 1
+TurtleContent.Dungeon.FrostmaneHollow.Health      = 1
+TurtleContent.Dungeon.FrostmaneHollow.Damage      = 1
+
+# dungeon / donjon
+TurtleContent.Dungeon.GilneasCity                 = 1
+TurtleContent.Dungeon.GilneasCity.Health          = 1
+TurtleContent.Dungeon.GilneasCity.Damage          = 1
+
+# dungeon / donjon
+TurtleContent.Dungeon.HateforgeQuarry             = 1
+TurtleContent.Dungeon.HateforgeQuarry.Health      = 1
+TurtleContent.Dungeon.HateforgeQuarry.Damage      = 1
+
+# dungeon / donjon
+TurtleContent.Dungeon.KarazhanCrypt               = 1
+TurtleContent.Dungeon.KarazhanCrypt.Health        = 1
+TurtleContent.Dungeon.KarazhanCrypt.Damage        = 1
+
+# dungeon / donjon
+TurtleContent.Dungeon.StormwindVault              = 1
+TurtleContent.Dungeon.StormwindVault.Health       = 1
+TurtleContent.Dungeon.StormwindVault.Damage       = 1
+
+# dungeon / donjon
+TurtleContent.Dungeon.StormwroughtRuins           = 1
+TurtleContent.Dungeon.StormwroughtRuins.Health    = 1
+TurtleContent.Dungeon.StormwroughtRuins.Damage    = 1
+
+# dungeon / donjon
+TurtleContent.Dungeon.WindhornCanyon              = 1
+TurtleContent.Dungeon.WindhornCanyon.Health       = 1
+TurtleContent.Dungeon.WindhornCanyon.Damage       = 1
+
+# raid
+TurtleContent.Dungeon.EmeraldSanctum              = 1
+TurtleContent.Dungeon.EmeraldSanctum.Health       = 1
+TurtleContent.Dungeon.EmeraldSanctum.Damage       = 1
+
+# raid
+TurtleContent.Dungeon.LowerKarazhanHalls          = 1
+TurtleContent.Dungeon.LowerKarazhanHalls.Health   = 1
+TurtleContent.Dungeon.LowerKarazhanHalls.Damage   = 1
+
+# raid
+TurtleContent.Dungeon.TimbermawHold               = 1
+TurtleContent.Dungeon.TimbermawHold.Health        = 1
+TurtleContent.Dungeon.TimbermawHold.Damage        = 1
+
+# raid
+TurtleContent.Dungeon.TowerOfKarazhan             = 1
+TurtleContent.Dungeon.TowerOfKarazhan.Health      = 1
+TurtleContent.Dungeon.TowerOfKarazhan.Damage      = 1
+
+########################################################################
+# NEW LANDS
+# NOUVELLES TERRES
+#
+# Goblins start on BlackstoneIsland, high elves in ThalassianHighlands. If you turn one off,
+# also turn the races off below (TurtleContent.Races.Enable = 0).
+# Les gobelins commencent à BlackstoneIsland, les hauts-elfes à ThalassianHighlands. Si tu en éteins une,
+# éteins aussi les races plus bas (TurtleContent.Races.Enable = 0).
+########################################################################
+
+TurtleContent.NewLand.Alahthalas                  = 1
+TurtleContent.NewLand.Balor                       = 1
+TurtleContent.NewLand.BlackstoneIsland            = 1
+TurtleContent.NewLand.GillijimsIsle               = 1
+TurtleContent.NewLand.Gilneas                     = 1
+TurtleContent.NewLand.GrimReaches                 = 1
+TurtleContent.NewLand.IcepointRock                = 1
+TurtleContent.NewLand.LapidisIsle                 = 1
+TurtleContent.NewLand.MoonwhisperCoast            = 1
+TurtleContent.NewLand.MountHyjal                  = 1
+TurtleContent.NewLand.Northwind                   = 1
+TurtleContent.NewLand.TelAbim                     = 1
+TurtleContent.NewLand.ThalassianHighlands         = 1
+
+########################################################################
+# WHAT TURTLE ADDS TO THE OLD LANDS
+# CE QUE TURTLE AJOUTE AUX ANCIENNES RÉGIONS
+########################################################################
+
+TurtleContent.OldLand.AlteracMountains            = 1
+TurtleContent.OldLand.ArathiHighlands             = 1
+TurtleContent.OldLand.Ashenvale                   = 1
+TurtleContent.OldLand.Azshara                     = 1
+TurtleContent.OldLand.Badlands                    = 1
+TurtleContent.OldLand.BlastedLands                = 1
+TurtleContent.OldLand.BurningSteppes              = 1
+TurtleContent.OldLand.Darkshore                   = 1
+TurtleContent.OldLand.Darnassus                   = 1
+TurtleContent.OldLand.DeadwindPass                = 1
+TurtleContent.OldLand.Desolace                    = 1
+TurtleContent.OldLand.DunMorogh                   = 1
+TurtleContent.OldLand.Durotar                     = 1
+TurtleContent.OldLand.Duskwood                    = 1
+TurtleContent.OldLand.DustwallowMarsh             = 1
+TurtleContent.OldLand.EasternPlaguelands          = 1
+TurtleContent.OldLand.ElwynnForest                = 1
+TurtleContent.OldLand.Felwood                     = 1
+TurtleContent.OldLand.Feralas                     = 1
+TurtleContent.OldLand.HillsbradFoothills          = 1
+TurtleContent.OldLand.LochModan                   = 1
+TurtleContent.OldLand.Moonglade                   = 1
+TurtleContent.OldLand.Mulgore                     = 1
+TurtleContent.OldLand.Orgrimmar                   = 1
+TurtleContent.OldLand.RedridgeMountains           = 1
+TurtleContent.OldLand.SearingGorge                = 1
+TurtleContent.OldLand.Silithus                    = 1
+TurtleContent.OldLand.SilverpineForest            = 1
+TurtleContent.OldLand.StonetalonMountains         = 1
+TurtleContent.OldLand.StormwindCity               = 1
+TurtleContent.OldLand.StranglethornVale           = 1
+TurtleContent.OldLand.SwampOfSorrows              = 1
+TurtleContent.OldLand.Tanaris                     = 1
+TurtleContent.OldLand.Teldrassil                  = 1
+TurtleContent.OldLand.TheBarrens                  = 1
+TurtleContent.OldLand.TheHinterlands              = 1
+TurtleContent.OldLand.ThousandNeedles             = 1
+TurtleContent.OldLand.ThunderBluff                = 1
+TurtleContent.OldLand.TirisfalGlades              = 1
+TurtleContent.OldLand.UnGoroCrater                = 1
+TurtleContent.OldLand.WesternPlaguelands          = 1
+TurtleContent.OldLand.Westfall                    = 1
+TurtleContent.OldLand.Wetlands                    = 1
+TurtleContent.OldLand.Winterspring                = 1
+
+########################################################################
+# WHAT TURTLE ADDS TO THE OLD DUNGEONS
+# CE QUE TURTLE AJOUTE AUX ANCIENS DONJONS
+########################################################################
+
+TurtleContent.OldDungeon.BlackfathomDeeps         = 1
+TurtleContent.OldDungeon.Deadmines                = 1
+TurtleContent.OldDungeon.MoltenCore               = 1
+TurtleContent.OldDungeon.OtherDungeons            = 1
+TurtleContent.OldDungeon.RazorfenDowns            = 1
+TurtleContent.OldDungeon.RazorfenKraul            = 1
+TurtleContent.OldDungeon.ScarletMonastery         = 1
+TurtleContent.OldDungeon.ShadowfangKeep           = 1
+TurtleContent.OldDungeon.Stratholme               = 1
+TurtleContent.OldDungeon.WailingCaverns           = 1
+TurtleContent.OldDungeon.ZulFarrak                = 1
+
+########################################################################
+# THE OTHER SETTINGS
+# LES AUTRES RÉGLAGES
+########################################################################
+
+#
+#    TurtleContent.Announce
+#        Description: Log how many Turtle WoW creatures/gameobjects are loaded at startup.
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+TurtleContent.Announce = 1
+
+#
+#    TurtleContent.BossScripts
+#        Description: Use the C++ boss scripts ported from Turtle WoW (dungeons, Karazhan,
+#                     Black Morass). When disabled, those creatures use their SmartAI rows.
+#                     Takes effect for creatures spawned after a .reload config or restart.
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+TurtleContent.BossScripts = 1
+
+#
+#    TurtleContent.KarazhanTowerKey
+#        Description: Players need the Upper Karazhan Tower Key (item 61234, end of the quests
+#                     "The Key to Karazhan") to enter the Tower of Karazhan, as on Turtle WoW.
+#                     Game masters and bots never need it.
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+TurtleContent.KarazhanTowerKey = 1
+
+#
+#    TurtleContent.TurtleSpellValues
+#        Description: When a converted Turtle WoW creature casts one of its own Turtle spells,
+#                     use Turtle's numbers (damage, healing, aura amounts, level scaling and
+#                     duration) instead of the 3.3.5 ones, which often differ a lot for the
+#                     same spell id (e.g. Sinister Strike 15667: +40 on Turtle, +900 in 3.3.5).
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+TurtleContent.TurtleSpellValues = 1
+
+#
+#    TurtleContent.GilneasCityRain
+#        Description: Heavy rain inside the Gilneas City dungeon (Turtle WoW behaviour).
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+TurtleContent.GilneasCityRain = 1
+
+#
+#    TurtleContent.Races.Enable
+#        Description: Goblins (race 9, Horde) and high elves (race 22, Alliance) can be created.
+#                     0 adds both races to CharacterCreating.Disabled.RaceMask (players and
+#                     mod-playerbots random bots). The 10 standard races are never affected.
+#                     The client still shows them in the creation screen (client patch-r).
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+TurtleContent.Races.Enable = 1
+
+#
+#    TurtleContent.Races.DeathKnight
+#        Description: Goblin and high elf death knights can be created. Other races' death
+#                     knights are not affected. Your server rules still apply on top
+#                     (Expansion, death knight level requirement, mod-individual-progression).
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+TurtleContent.Races.DeathKnight = 1
+
+#
+#    TurtleContent.Races.TurtleRacials
+#        Description: Goblins and high elves get the Turtle WoW racial abilities
+#                     (goblin: Prospecting, Aggressive Negotiations, Exit Strategy;
+#                      high elf: Quel'dorei Meditation, Enchanting Specialization,
+#                      Swiftness of the Rangers, Bow Specialization). Learnt at login.
+#                     0 removes them again (the races then have no racial abilities).
+#                     Needs the client patch-z with the new Spell.dbc.
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+TurtleContent.Races.TurtleRacials = 1

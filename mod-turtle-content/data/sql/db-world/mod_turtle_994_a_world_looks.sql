@@ -1,0 +1,83 @@
+-- mod-turtle-content : looks of the creatures and objects added by this batch (server side). Safe to run again.
+SET NAMES utf8mb4;
+DELETE FROM `creaturemodeldata_dbc` WHERE `ID` BETWEEN 7500 AND 7549;
+INSERT INTO `creaturemodeldata_dbc` (`ID`,`Flags`,`ModelName`,`SizeClass`,`ModelScale`,`BloodID`,`FootprintTextureID`,`FootprintTextureLength`,`FootprintTextureWidth`,`FootprintParticleScale`,`FoleyMaterialID`,`FootstepShakeSize`,`DeathThudShakeSize`,`SoundID`,`CollisionWidth`,`CollisionHeight`,`MountHeight`,`GeoBoxMinX`,`GeoBoxMinY`,`GeoBoxMinZ`,`GeoBoxMaxX`,`GeoBoxMaxY`,`GeoBoxMaxZ`,`WorldEffectScale`,`AttachedEffectScale`,`MissileCollisionRadius`,`MissileCollisionPush`,`MissileCollisionRaise`) VALUES
+(7500,0,'Creature\\BabyMoonkin\\BabyMoonkin_NE.mdx',0,1.0,0,1,4.0,4.0,1.0,0,0,0,1288,0.6944000124931335,2.0829999446868896,0.0,-2.8072314262390137,-3.122183322906494,-1.1493234634399414,2.8641457557678223,3.0927302837371826,5.170466423034668,1.0,1.0,0.0,0.0,0.0),
+(7501,0,'Creature\\Ogre\\OgreAlchemist.mdx',3,1.0,1,4,18.0,12.0,1.0,0,0,10,32,0.75,2.3610000610351562,0.0,-1.7092642784118652,-1.146716833114624,-0.010559218004345894,1.371464490890503,1.1433769464492798,4.280982494354248,1.0,1.0,0.0,0.0,0.0);
+DELETE FROM `creaturedisplayinfo_dbc` WHERE `ID` BETWEEN 41300 AND 41399;
+INSERT INTO `creaturedisplayinfo_dbc` (`ID`,`ModelID`,`SoundID`,`ExtendedDisplayInfoID`,`CreatureModelScale`,`CreatureModelAlpha`,`TextureVariation_1`,`TextureVariation_2`,`TextureVariation_3`,`PortraitTextureName`,`BloodLevel`,`BloodID`,`NPCSoundID`,`ParticleColorID`,`CreatureGeosetData`,`ObjectEffectPackageID`) VALUES
+(41300,57,0,26320,1.0,255,'','','','',0,0,0,0,0,0),
+(41301,57,0,26321,1.0,255,'','','','',0,0,0,0,0,0),
+(41302,57,0,26322,1.0,255,'','','','',0,0,0,0,0,0),
+(41303,57,0,26323,1.0,255,'','','','',0,0,0,0,0,0),
+(41304,58,0,26324,1.0,255,'','','','',0,0,0,0,0,0),
+(41305,57,0,26325,1.0,255,'','','','',0,0,0,0,0,0),
+(41306,58,0,26326,1.0,255,'','','','',0,0,0,0,0,0),
+(41307,58,0,26327,1.0,255,'','','','',0,0,0,0,0,0),
+(41308,3545,0,0,1.0,255,'OgreSkin1Purple','OgreSkin2Purple','','',0,0,0,0,0,0),
+(41309,21,0,0,1.0,255,'HumanMaleGuard','','','',0,0,0,0,0,0),
+(41310,2208,0,26328,1.0,255,'','','','',0,0,0,0,0,0),
+(41311,2209,0,26329,1.0,255,'','','','',0,0,0,0,0,0),
+(41312,50,0,26330,1.0,255,'','','','',0,0,0,0,0,0),
+(41313,7500,0,0,1.0,255,'BABYMOONKINNE','','','',0,0,0,0,0,0),
+(41314,83,0,0,1.0,255,'FatherBear','','','',0,0,0,0,0,0),
+(41315,53,0,26331,1.0,255,'','','','',0,0,0,0,0,0),
+(41316,27,0,0,2.0,255,'KotoPatriarch','','','',0,0,0,0,0,0),
+(41317,49,0,26332,1.0,255,'','','','',0,0,0,0,0,0),
+(41318,55,0,26333,1.0,255,'','','','',0,0,0,0,0,0),
+(41319,51,0,26334,1.0,255,'','','','',0,0,0,0,0,0),
+(41320,7412,0,0,1.0,255,'FurbolgSkinYellowBrownMage','FurbolgStuffGray','FurbolgArmorBrown','',0,0,0,0,0,0),
+(41321,7501,0,0,1.0,255,'OgreSkinAlchemist','goblinalchemist','Alchemist_extra','',0,0,0,0,0,0);
+DELETE FROM `creaturedisplayinfoextra_dbc` WHERE `ID` BETWEEN 26320 AND 26399;
+INSERT INTO `creaturedisplayinfoextra_dbc` (`ID`,`DisplayRaceID`,`DisplaySexID`,`SkinID`,`FaceID`,`HairStyleID`,`HairColorID`,`FacialHairID`,`NPCItemDisplay1`,`NPCItemDisplay2`,`NPCItemDisplay3`,`NPCItemDisplay4`,`NPCItemDisplay5`,`NPCItemDisplay6`,`NPCItemDisplay7`,`NPCItemDisplay8`,`NPCItemDisplay9`,`NPCItemDisplay10`,`NPCItemDisplay11`,`Flags`,`BakeName`) VALUES
+(26320,5,0,3,2,2,3,6,0,0,0,10046,0,4312,6019,0,0,0,0,0,'51470b3f51fac73a8578fe5fdb25f5c.blp'),
+(26321,5,0,0,4,9,7,1,0,0,0,6174,0,3201,6175,3841,3454,0,0,0,'9d7f477ac05c47ba574d9f950efae5.blp'),
+(26322,5,0,2,5,5,2,12,0,0,10256,0,5865,7587,5871,0,10164,0,0,0,'89490fcf97ab1c02a4dd301968c49f0.blp'),
+(26323,5,0,1,1,9,0,6,0,0,10393,5851,8347,7033,6190,0,10351,0,0,0,'ee33c8f6a3f0592e2896a3c7e0c7d90.blp'),
+(26324,5,1,2,3,3,1,6,0,0,10635,0,0,10636,5463,0,0,0,0,0,'aa9aa021c4fb195c6c591d456d0fd2e.blp'),
+(26325,5,0,4,8,2,8,0,0,0,9023,0,0,9025,8920,11128,0,0,0,0,'16635b1ea260a94219adc60a87c955e.blp'),
+(26326,5,1,3,4,4,4,5,0,4594,21173,0,7761,8152,8062,0,8063,0,0,0,'b6dde7e89bcf0a4690672a8e99d5f577.blp'),
+(26327,5,1,0,3,1,9,0,0,8198,21873,0,4598,683,9081,0,1017,0,0,0,'d74dadd0b06dadedfba2053ec6db122f.blp'),
+(26328,10,0,0,0,0,0,0,0,0,0,33343,33370,33342,33366,0,33367,0,0,0,'Helfmranger1.blp'),
+(26329,10,1,0,2,0,1,0,0,0,0,33343,33370,33342,33366,0,33367,0,0,0,'Helffranger1.blp'),
+(26330,1,1,5,1,14,0,0,0,0,0,0,0,5714,22800,0,22801,0,0,0,'kamiof3.blp'),
+(26331,3,0,13,0,0,6,11,0,0,0,0,0,0,0,0,0,0,0,0,'purefrostearthen.blp'),
+(26332,1,0,0,7,0,5,5,31488,0,3903,32065,12449,31486,31570,0,17057,0,0,0,'Mraven.blp'),
+(26333,4,0,4,0,2,3,3,8972,0,33158,33922,6215,12321,8243,0,0,0,0,0,'Theartificer.blp'),
+(26334,2,0,0,0,12,5,0,0,16386,0,0,0,0,41236,0,9390,0,0,0,'grommash.blp');
+DELETE FROM `gameobjectdisplayinfo_dbc` WHERE `ID` IN (53739,56497,56956,56107,53133,52894,57113,57428,53713,63182);
+INSERT INTO `gameobjectdisplayinfo_dbc` (`ID`,`ModelName`,`Sound_1`,`Sound_2`,`Sound_3`,`Sound_4`,`Sound_5`,`Sound_6`,`Sound_7`,`Sound_8`,`Sound_9`,`Sound_10`,`GeoBoxMinX`,`GeoBoxMinY`,`GeoBoxMinZ`,`GeoBoxMaxX`,`GeoBoxMaxY`,`GeoBoxMaxZ`,`ObjectEffectPackageID`) VALUES
+(53739,'World\\GENERIC\\DWARF\\PASSIVE DOODADS\\Signs\\DwarfSign_Miner.mdx',0,0,0,0,0,0,0,0,0,0,-3.986006021499634,-0.8331120610237122,2.3877718448638916,1.7121644020080566,0.8685390949249268,8.202006340026855,0),
+(56497,'World\\KALIMDOR\\MAURADON\\PASSIVEDOODADS\\SatyrFloorBraziers\\SatyrFloorBrazierGreen01.mdx',0,0,0,0,0,0,0,0,0,0,-3.001865863800049,-2.6747539043426514,-0.12757056951522827,2.743744134902954,3.3685057163238525,9.760578155517578,0),
+(56956,'World\\KHAZMODAN\\BADLANDS\\PASSIVEDOODADS\\Trees\\BadlandsTree03Dead.mdx',0,0,0,0,0,0,0,0,0,0,-9.623347282409668,-7.409708499908447,-1.7984074354171753,9.175965309143066,1.7329884767532349,20.47648811340332,0),
+(56107,'World\\KALIMDOR\\DARKSHORE\\PASSIVEDOODADS\\DarkshoreTrees\\DarkshoreTree07.mdx',0,0,0,0,0,0,0,0,0,0,-3.0481553077697754,-4.148995876312256,-0.5329457521438599,2.3490536212921143,3.4343364238739014,11.700215339660645,0),
+(53133,'World\\AZEROTH\\WESTFALL\\PASSIVEDOODADS\\Trees\\WestFallTree04.mdx',0,0,0,0,0,0,0,0,0,0,-5.433140754699707,-7.233572483062744,-0.11912480741739273,6.036117076873779,6.224341869354248,21.29349708557129,0),
+(52894,'World\\AZEROTH\\REDRIDGE\\PASSIVEDOODADS\\Trees\\RedridgeTreeMid01.mdx',0,0,0,0,0,0,0,0,0,0,-3.2159900665283203,-4.19681978225708,-0.4923419952392578,2.3051199913024902,3.5787599086761475,11.700200080871582,0),
+(57113,'World\\KHAZMODAN\\IRONFORGE\\PASSIVEDOODADS\\Trees\\IronForgeSnowTree01.mdx',0,0,0,0,0,0,0,0,0,0,-4.9753899574279785,-4.076169967651367,-0.46004199981689453,4.947690010070801,4.4606099128723145,16.055099487304688,0),
+(57428,'World\\LORDAERON\\PLAGUELAND\\PASSIVEDOODADS\\TREES\\PlaguelandTree09.mdx',0,0,0,0,0,0,0,0,0,0,-18.997074127197266,-21.55830192565918,-2.355170726776123,19.066312789916992,18.79138946533203,77.211669921875,0),
+(53713,'World\\GENERIC\\DWARF\\PASSIVE DOODADS\\Signs\\DwarfSign_Bags.mdx',0,0,0,0,0,0,0,0,0,0,-3.986006021499634,-0.8331120610237122,2.3877718448638916,1.7121644020080566,0.8685390949249268,8.202006340026855,0),
+(63182,'World\\Generic\\PassiveDoodads\\PostBoxes\\PostBoxHigh1Elf.mdx',0,0,0,0,0,0,0,0,0,0,-0.517973780632019,-0.5275043249130249,0.004483011085540056,0.5177690386772156,0.5240188241004944,2.417233467102051,0);
+DELETE FROM `creature_model_info` WHERE `DisplayID` BETWEEN 41300 AND 41399;
+INSERT INTO `creature_model_info` (`DisplayID`,`BoundingRadius`,`CombatReach`,`Gender`,`DisplayID_Other_Gender`,`VerifiedBuild`) VALUES
+(41300,0.383,1.5,0,0,NULL),
+(41301,0.383,1.5,0,0,NULL),
+(41302,0.383,1.5,0,0,NULL),
+(41303,0.383,1.5,0,0,NULL),
+(41304,0.383,1.5,1,0,NULL),
+(41305,0.383,1.5,0,0,NULL),
+(41306,0.383,1.5,1,0,NULL),
+(41307,0.383,1.5,1,0,NULL),
+(41308,2.0,2.0,2,0,NULL),
+(41309,2.0,2.0,2,0,NULL),
+(41310,2.0,2.0,0,0,NULL),
+(41311,2.0,2.0,1,0,NULL),
+(41312,0.5,1.5,1,0,NULL),
+(41313,0.5,1.5,2,0,NULL),
+(41314,0.5,1.5,2,0,NULL),
+(41315,0.5,1.5,0,0,NULL),
+(41316,0.5,1.5,2,0,NULL),
+(41317,0.5,1.5,0,0,NULL),
+(41318,0.5,1.5,0,0,NULL),
+(41319,1.5,1.5,0,0,NULL),
+(41320,1.5,1.5,2,0,NULL),
+(41321,1.5,1.5,2,0,NULL);

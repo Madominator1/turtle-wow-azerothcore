@@ -1,0 +1,4 @@
+DELETE FROM `skilllineability_dbc` WHERE `ID` IN (590, 592, 727, 3269, 3270, 3271, 3272, 3273, 3274, 5989, 5990, 5991, 5992, 5993, 5994, 7594, 12518, 14779, 14787, 14788, 14815, 14816, 14817, 14818, 15040, 15041, 15606, 15607, 16999, 17000, 17003, 17004, 18299, 20089, 20091, 20110, 20283, 20289, 20290, 20867, 20868, 21723);
+UPDATE `quest_template` SET `AllowableRaces` = `AllowableRaces` & ~256 WHERE `AllowableRaces` IN (595|256, 178|256, 514|256);
+UPDATE `quest_template` SET `AllowableRaces` = `AllowableRaces` & ~2097152 WHERE `AllowableRaces` = (1029|2097152);
+UPDATE `conditions` SET `ConditionValue1` = `ConditionValue1` & ~2097152 WHERE `ConditionTypeOrReference` = 16 AND `SourceTypeOrReferenceId` = 14 AND `ConditionValue1` IN (2043|2097152, 1983|2097152, 2046|2097152, 2039|2097152, 1023|2097152);

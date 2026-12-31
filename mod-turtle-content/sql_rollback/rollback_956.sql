@@ -1,0 +1,11 @@
+DELETE FROM `spell_dbc` WHERE `ID` IN (646090, 646091, 646092, 646093, 646094, 646095, 646700, 646701, 646702, 646703, 646704, 646705);
+DELETE FROM `spell_script_names` WHERE `spell_id` IN (646090, 646092, 646094, 646700, 646702, 646704, 646091, 646093, 646095, 646701, 646703, 646705);
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId` = 17 AND `SourceEntry` IN (646090, 646092, 646094, 646700, 646702, 646704);
+DELETE FROM `item_template` WHERE `entry` IN (1041064, 1041065, 1041066, 1050445, 1050446, 1050447);
+UPDATE `quest_template` SET `StartItem` = 15908, `RequiredItemId1` = 15908 WHERE `ID` = 41177;
+UPDATE `quest_template` SET `StartItem` = 15908, `RequiredItemId1` = 15908 WHERE `ID` = 41178;
+UPDATE `quest_template` SET `StartItem` = 15908, `RequiredItemId1` = 15908 WHERE `ID` = 41179;
+UPDATE `quest_template` SET `StartItem` = 50445, `RequiredItemId1` = 50445 WHERE `ID` = 60160;
+UPDATE `quest_template` SET `StartItem` = 15908, `RequiredItemId1` = 15908 WHERE `ID` = 60161;
+UPDATE `quest_template` SET `StartItem` = 15908, `RequiredItemId1` = 15908 WHERE `ID` = 60162;
+UPDATE `quest_template_addon` SET `SpecialFlags` = `SpecialFlags` & ~2 WHERE `ID` IN (41177, 41178, 41179, 60160, 60161, 60162);

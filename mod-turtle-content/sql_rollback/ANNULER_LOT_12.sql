@@ -1,0 +1,28 @@
+SET NAMES utf8mb4;
+DELETE FROM `quest_template` WHERE `ID` IN (40321,40322,40323,40324,40325);
+DELETE FROM `quest_template_addon` WHERE `ID` IN (40321,40322,40323,40324,40325);
+DELETE FROM `quest_offer_reward` WHERE `ID` IN (40321,40322,40323,40324,40325);
+DELETE FROM `quest_request_items` WHERE `ID` IN (40321,40322,40323,40324,40325);
+DELETE FROM `creature_queststarter` WHERE `quest` IN (40321,40322,40323,40324,40325);
+DELETE FROM `creature_questender` WHERE `quest` IN (40321,40322,40323,40324,40325);
+DELETE FROM `creature_template` WHERE `entry` IN (91195);
+DELETE FROM `creature_template_model` WHERE `CreatureID` IN (91195);
+DELETE FROM `item_template` WHERE `entry` IN (60470);
+DELETE FROM `item_dbc` WHERE `ID` IN (60470);
+DELETE FROM `areatable_dbc` WHERE `ID` IN (5024,5052);
+DELETE FROM `taxinodes_dbc` WHERE `ID` IN (338,339);
+DELETE FROM `taxipath_dbc` WHERE `ID` IN (2060,2061);
+DELETE FROM `taxipathnode_dbc` WHERE `ID` BETWEEN 61400 AND 61499;
+DELETE FROM `npc_text` WHERE `ID`=81046;
+DELETE FROM `gossip_menu` WHERE `MenuID`=81046;
+DELETE FROM `gossip_menu_option` WHERE (`MenuID`=81046 AND `OptionID`=0) OR (`MenuID`=41054 AND `OptionID`=5);
+UPDATE `creature_template` SET `gossip_menu_id`=0,`AIName`='' WHERE `entry`=81046;
+UPDATE `creature_template` SET `AIName`='' WHERE `entry`=60611;
+DELETE FROM `smart_scripts` WHERE `entryorguid` IN (81046,60611) AND `source_type`=0;
+DELETE FROM `conditions` WHERE `SourceTypeOrReferenceId`=15 AND `SourceGroup`=81046;
+DELETE FROM `fishing_loot_template` WHERE `Entry`=5024;
+DELETE FROM `skill_fishing_base_level` WHERE `entry` IN (5024,5052);
+DELETE FROM `game_graveyard` WHERE `ID`=1930;
+DELETE FROM `graveyard_zone` WHERE `ID`=1930;
+DELETE FROM `creature` WHERE `guid`=9990974;
+

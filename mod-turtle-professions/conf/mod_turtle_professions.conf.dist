@@ -1,0 +1,35 @@
+[worldserver]
+
+########################################
+# mod-turtle-professions configuration
+########################################
+#
+# One setting per profession: 1 = on, 0 = off.
+# Change a value, then type ".reload config" in the game or in the server window (or restart).
+#
+# When a profession is off, its trainers, suppliers, quests, plans in loot, trees and gardens
+# are no longer in the world. Players who already learned it keep it, with their items.
+#
+#    TurtleProfessions.Jewelcrafting
+#        Description: Turtle WoW jewelcrafting (trainers, plans, gemology and goldsmithing).
+#                     The jewelcrafting of 3.3.5 is not changed.
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+TurtleProfessions.Jewelcrafting = 1
+
+#
+#    TurtleProfessions.Survival
+#        Description: Survival (trainers, trees to cut, tents, fishing boats, traps).
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+TurtleProfessions.Survival = 1
+
+#
+#    TurtleProfessions.Gardening
+#        Description: Gardening (gardeners, seeds, planters, harvests).
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+TurtleProfessions.Gardening = 1
