@@ -17,6 +17,8 @@ Three folders, for one AzerothCore server:
 
 **What changed:** see the top of `mod-turtle-content/README.md`.
 
+**Thanks and licence:** Turtle WoW, Penqle and Tortoise-WoW, Thorsten42, AzerothCore and many others: see `CREDITS.md`. The code is under AGPL-3.0 (`LICENSE`). Unofficial fan project, not affiliated with Blizzard Entertainment.
+
 ---
 
 # Contenu de Turtle WoW pour AzerothCore 3.3.5a
@@ -37,3 +39,5 @@ Trois dossiers, pour un serveur AzerothCore :
 **Réglages :** tout s'allume et s'éteint dans les fichiers `.conf`, jamais dans la base de données.
 
 **Ce qui a changé :** en haut de `mod-turtle-content/LISEZMOI.md`.
+
+**Remerciements et licence :** Turtle WoW, Penqle et Tortoise-WoW, Thorsten42, AzerothCore et beaucoup d'autres : voir `CREDITS.md`. Le code est sous AGPL-3.0 (`LICENSE`). Projet de fans non officiel, pas affilié à Blizzard Entertainment.
