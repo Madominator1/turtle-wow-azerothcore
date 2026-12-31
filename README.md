@@ -46,6 +46,12 @@ When it is done, you see this:
 
 **A problem?** In the `Turtle` folder, double-click `CHECK_CLIENT`. It says what to fix.
 
+## Report a bug
+
+Please report every bug directly in the mod's thread on Discord:
+
+**WoW Modding Community** server > **show-your-work** channel > **Turtle wow module** thread, by Madominator.
+
 ---
 
 # Turtle WoW pour AzerothCore 3.3.5a
@@ -93,6 +99,12 @@ Quand c'est fini, tu vois ceci :
 ![Fini](guide/5-done.png)
 
 **Un problème ?** Dans le dossier `Turtle`, double-clique sur `CHECK_CLIENT`. Il dit quoi corriger.
+
+## Signaler un bogue
+
+Pour signaler un bogue, écris directement dans le fil du mod sur Discord :
+
+serveur **WoW Modding Community** > salon **show-your-work** > fil **Turtle wow module**, par Madominator.
 
 ---
 
