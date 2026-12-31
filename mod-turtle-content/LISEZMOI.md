@@ -39,6 +39,13 @@ Contenu Turtle WoW pour AzerothCore 3.3.5a : **nouvelles zones, PNJ, quêtes, ob
 - **Tu avais la version 2 du 25 ou du 26 décembre :** copie le nouveau dossier du module par-dessus l'ancien (nouveaux fichiers de base de données), donne les 3 nouveaux patchs à chaque joueur et relance `INSTALLER-CARTES.bat`. Pas besoin de recompiler.
 - **Client :** celui qu'on conseille reste le client 3.3.5a HD 32 bits de ChromieCraft. Un client 3.3.5a ordinaire s'ouvre maintenant aussi, mais seulement avec `WowTurtle.exe` ; ce qui y reste mauvais est dans les limites connues.
 
+### Nouveau dans la version 2q (31 décembre 2026)
+
+Cette version remplace la 2p.
+
+- **Corrigé : les hauts elfes n'avaient pas de talents.** Leur fenêtre de talents montrait seulement les glyphes, pour toutes les classes. Tous les arbres sont là maintenant. Les autres races n'étaient pas touchées. Les points déjà enregistrés n'ont jamais été perdus.
+- **Mise à jour depuis la 2p :** donne le nouveau `patch-y.mpq` à chaque joueur. Le serveur ne change pas.
+
 ### Nouveau dans la version 2p (30 décembre 2026)
 
 Cette version remplace la 2o.

@@ -48,6 +48,13 @@ Quick install, one page: **INSTALL.txt**. Français : **INSTALLATION.txt** et **
 - **Coming from the version 2 of December 25 or 26:** copy the new module folder over the old one (new database files), give every player the 3 new patches, and run `INSTALLER-CARTES.bat` again. No rebuild.
 - **Client:** the advised one is still the 32-bit 3.3.5a HD client from ChromieCraft. An ordinary 3.3.5a client now opens too, but only with `WowTurtle.exe`; what still looks wrong there is in the known limits.
 
+### New in version 2q (December 31, 2026)
+
+This version replaces 2p.
+
+- **Fixed: high elves had no talents.** Their talent window only showed the glyphs, for every class. All the talent trees are there now. The other races were not affected. Points already saved were never lost.
+- **Update from 2p:** give every player the new `patch-y.mpq`. The server does not change.
+
 ### New in version 2p (December 30, 2026)
 
 This version replaces 2o.
