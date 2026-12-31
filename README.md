@@ -110,4 +110,4 @@ serveur **WoW Modding Community** > salon **show-your-work** > fil **Turtle wow 
 
 What changed / Ce qui a changé : `mod-turtle-content/README.md`, `mod-turtle-content/LISEZMOI.md`.
 
-Thanks and licence / Remerciements et licence : Turtle WoW, Penqle and Tortoise-WoW, Thorsten42, AzerothCore and many others, see [CREDITS.md](CREDITS.md). Code: [AGPL-3.0](LICENSE). Unofficial fan project, not affiliated with Blizzard Entertainment.
+Thanks and licence / Remerciements et licence : Turtle WoW, Penqle and Tortoise-WoW, Thorsten42, Grimfeather and Individual Progression, AzerothCore and many others, see [CREDITS.md](CREDITS.md). Code: [AGPL-3.0](LICENSE). Unofficial fan project, not affiliated with Blizzard Entertainment.
