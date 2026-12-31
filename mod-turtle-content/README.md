@@ -10,10 +10,16 @@ Quick install, one page: **INSTALL.txt**. Français : **INSTALLATION.txt** et **
 |---|---|
 | Zones | Turtle's new zones and fixes to 3.3.5 zones (Arathi, Balor, Gilneas, Tel'Abim, Hyjal, Moonwhisper Coast, … see `docs/ZONES.md`), and the three race start zones: **Thalassian Highlands**, **Alah'Thalas** (High Elves) and **Blackstone Island** (Goblins) |
 | Races | **Goblin** (race 9) and **High Elf** (race 22) with their ~190 quests, racial spells, starting gear, languages, mage portals, class quests (hunter taming, etc.) — everything in `data/sql/db-world/` (SQL 045–048, 950 and up) and `src/mod_turtle_content_races.cpp` |
-| Client | `client/patch-y.mpq`, `client/patch-z.mpq`, `client/patch-r.mpq` and the `WowTurtle.exe` patcher |
+| Players | everything is in `PLAYER.zip`: the 3 patches, the shop addon and the installer that makes `WowTurtle.exe` |
 | Server data | ready-made maps / vmaps / mmaps for all the Turtle terrain, with an installer that makes a backup |
 
 **Tested with:** the WoW 3.3.5a **HD client, 32-bit, from ChromieCraft** (recommended: best results). Another 3.3.5a client may work but images and client tables can differ. Server core: AzerothCore `b4bbae96` with mod-playerbots, `Expansion = 1`, MySQL in **strict mode** (every SQL file was tested twice in strict mode).
+
+## Update from any older version
+
+**Server:** close it, replace the folders in `modules`, run CMake, build, and run `INSTALLER-CARTES.bat` again. The database updates itself.
+
+**Players:** put the new `PLAYER.zip` in the game folder and double-click `INSTALLER.bat` again.
 
 ## New in version 2
 
@@ -28,7 +34,6 @@ Quick install, one page: **INSTALL.txt**. Français : **INSTALLATION.txt** et **
 - **The Tower needs its key** (Upper Karazhan Tower Key), as on Turtle: the quests "The Key to Karazhan" start with Lord Ebonlocke in Darkshire. `TurtleContent.KarazhanTowerKey = 0` turns this off. The Lower Halls need no key. The two raids have a 5-day lock.
 - The red orb next to the chessboard leads to the Rock of Desolation. It opens for the whole raid with the Scepter of Medivh, or once the King is dead. Lord Blackwald II comes when the Dark Rider Champion is dead. Moroes is friendly: talk to him when the other four bosses are dead.
 - Bosses use Turtle's spells, timers, damage and immunities (C++ in `src/bosses`). Quests, loot, voices and music are included.
-- **Coming from version 1:** rebuild the core, run `INSTALLER-CARTES.bat` again, give every player the new patches. The database updates itself (only new files are added).
 
 ### Fixed on December 27, 2026
 
@@ -38,14 +43,13 @@ Quick install, one page: **INSTALL.txt**. Français : **INSTALLATION.txt** et **
 - Felstrider Retreat: grass and flowers instead of seaweed. Eight other sets of small ground plants had the same mistake, and 15 more used stand-in plants or none: they all have Turtle's plants now.
 - Music: about 200 places play Turtle's own music and ambience. Many Turtle areas were silent, or played the music of a 3.3.5 place which has the same number (older notes below that say "zone music left out" are no longer true). This is why `patch-y.mpq` is much bigger.
 - Minimap: Ursan Heights and about 200 other map tiles, and 15 buildings or dungeons, now show the same drawing as on Turtle. In the Scarlet Monastery Armory some rooms stay black or striped: Turtle's own drawings of those rooms are missing or belong to other rooms.
-- Dungeon entrances and zone passages: one client table (AreaTrigger) was in the wrong order in the first builds of version 2, so walking into some entrances did nothing. It is fixed; replace patch-y.mpq.
+- Dungeon entrances and zone passages: one client table (AreaTrigger) was in the wrong order in the first builds of version 2, so walking into some entrances did nothing. It is fixed.
 - Loot: six dungeon bosses, Armory Quartermaster Daghelm among them, drop their Turtle items. They dropped nothing useful. Wrong items are gone too: a few bosses and quests gave a level-80 item of 3.3.5 which has the same number as Turtle's item, and 14 set-exchange quests gave the same piece back.
 - 237 items have their Turtle bonuses again (critical strike, hit, dodge, parry, block, haste, armor penetration), written as 3.3.5 ratings worth the same at level 60.
 - Two companions can be found again: Skitterweb Hatchling and Araxxna's Hatchling.
 - Flight masters: Slickwick Oil Rig, Ironforge Airfields and Gnomeregan Reclamation have their flights. As in the original game, a flight point only shows after you have been there. **For Tel'Abim: talk once to its flight master, Tezzin; then the flight from Gadgetzan appears.**
 - The boat from Auberdine to Alah'Thalas now stops with its bow against the west pier: walk on and off, no jump needed. It still touches the dock a little when it comes and goes, like the original boats of this harbor (Turtle's own place is used by the 3.3.5 Exodar boat).
 - High Elves: their own background on the character selection screen. Random names work for High Elves and Goblins (Turtle's names; Turtle only has six for Goblins).
-- **Coming from the version 2 of December 25 or 26:** copy the new module folder over the old one (new database files), give every player the 3 new patches, and run `INSTALLER-CARTES.bat` again. No rebuild.
 - **Client:** the advised one is still the 32-bit 3.3.5a HD client from ChromieCraft. An ordinary 3.3.5a client now opens too, but only with `WowTurtle.exe`; what still looks wrong there is in the known limits.
 
 ### New in version 2q (December 31, 2026)
@@ -53,7 +57,6 @@ Quick install, one page: **INSTALL.txt**. Français : **INSTALLATION.txt** et **
 This version replaces 2p.
 
 - **Fixed: high elves had no talents.** Their talent window only showed the glyphs, for every class. All the talent trees are there now. The other races were not affected. Points already saved were never lost.
-- **Update from 2p:** give every player the new `patch-y.mpq`. The server does not change.
 
 ### New in version 2p (December 30, 2026)
 
@@ -65,7 +68,6 @@ This version replaces 2o.
 - **Fixed:** a page of the gardening book showed the letters \n instead of new lines.
 - **Fixed:** the Libram of the Resolute works again. The professions had removed its spell.
 - **Limit:** a creature of the original game that Turtle removed does not come back when its land is turned off.
-- **Update:** copy the 3 folders, run CMake, rebuild, and give every player the new patches. The map files are the same as in 2n.
 
 ### New in version 2o (December 30, 2026)
 
@@ -79,7 +81,6 @@ This version replaces 2n. Test robots took the Turtle quests from their real giv
 - **People and objects:** doubled people are gone, missing people, guards and coins are back, and the jukebox and radios play.
 - **Professions:** Pietro Paraveno sells his patterns, and bags have the right category.
 - **Known limit:** 40 Turtle tier sets (item sets 641 to 680) have no set bonus yet.
-- **Update:** copy both folders, run CMake, rebuild, and give every player the new patches. The map files are the same as in 2n.
 
 ### New in version 2n (December 30, 2026)
 
@@ -93,12 +94,10 @@ Version 2l was checked in the real game. This version fixes what was found there
 - **Trainers of the professions** offer their lessons and goods, no longer the reset of talents.
 - **Ostarius and Timbermaw Hold:** a portal or device that is closed really disappears. Some stayed until their time ran out, even after the fight.
 - **Seen in the game:** the professions windows and their trainers, trees, tent, fishing boat, planter and every growth stage of the five plants, the zeppelin at both docks, the whole Ostarius fight, the Kronn fight in Timbermaw Hold with its dream portals, the Bael Modan hall. The quests from start to end and the 323 recipes were checked by test robots.
-- **Coming from 2m:** only `patch-y.mpq`, the client checker and the guides are new. Nothing changes on the server.
-- **Coming from an older version, 2l included:** copy both folders, run CMake, rebuild, install the map files again (INSTALLER-CARTES or install_maps.py) and give every player the new patches.
 
 ### New in version 2l (December 30, 2026)
 
-**The zip now has a second folder, `mod-turtle-professions`: Turtle's professions, as an option.** Copy it into `modules` too, next to this one.
+**A second folder, `mod-turtle-professions`: Turtle's professions, as an option.** Copy it into `modules` too, next to this one.
 
 - **Jewelcrafting:** Turtle's trainers, plans and recipes, with gemology and goldsmithing. The jewelcrafting of 3.3.5 stays too.
 - **Survival:** trainers, about 1,000 trees to cut at any time (3,000 places), tents, fishing boats, fishing traps.
@@ -114,7 +113,6 @@ Version 2l was checked in the real game. This version fixes what was found there
 - Turtle creatures and objects come back after the same time as on Turtle. Creatures of 3.3.5 do not change. Several casters no longer cast without a pause.
 - High Speaker Jam'wahli and two Timbermaw bosses give the loot that was missing.
 - **How it was checked:** by test robots on a test server: 64 of the 65 quests from start to end, the whole Ostarius fight, the 323 recipes of the professions, trees, tents, boats, traps, the cabbage and the three switches. The 65th quest, "Training the Beast", needs a human hunter, which this module does not have.
-- **Coming from an older version:** copy both folders, run CMake, rebuild, give every player the new patches. Install the map files again: version 2n has new ones.
 
 ### New in version 2k (December 29, 2026)
 
@@ -122,14 +120,13 @@ Version 2l was checked in the real game. This version fixes what was found there
 
 | What | Windows | Linux, macOS |
 |---|---|---|
-| Make `WowTurtle.exe` | `PATCHER_WowTurtle.bat` | `python3 TurtlePatcher.py /path/to/game` |
-| Check a client | `CHECK_CLIENT.bat` | `python3 CheckClient.py /path/to/game` |
+| Install the game files | `INSTALLER.bat` | `python3 Turtle/installer.py` |
+| Check a client | `Turtle\CHECK_CLIENT.bat` | `python3 Turtle/CheckClient.py /path/to/game` |
 | Install the server maps | `INSTALLER-CARTES.bat` | `python3 install_maps.py /path/to/Data` |
 | Remove the server maps | `ANNULER-CARTES.bat` | `python3 install_maps.py --undo /path/to/Data` |
 
 - They need Python 3.6 or later and nothing else.
 - They were compared with the Windows ones on a Windows PC: same `WowTurtle.exe` byte for byte, same verdicts on 24 good and broken clients, same maps installed and removed. They have not been run on a real Linux or macOS machine yet: tell us if something goes wrong.
-- **Coming from version 2j:** nothing else is new. No rebuild, same patches, same maps, same database.
 
 ### New in version 2j (December 29, 2026)
 
@@ -143,7 +140,6 @@ Version 2l was checked in the real game. This version fixes what was found there
 
 **Fixed in the whole world:** creatures of the original world now use powers they could never pay for (Sunder Armor of the Spitefin Murlocs, Backstab of the Defias Smugglers and about 250 others), as on Turtle. Twelve Turtle casters no longer repeat one spell so fast that their other spells never come.
 
-- **Coming from any older version:** copy the new module folder over the old one, **run CMake again and rebuild, run `INSTALLER-CARTES.bat` again** (the dungeon has its own server maps), then give every player the 3 patches. The database updates itself.
 - Seen in the real game: the gate with and without the key, the way in, the loading screen, the rooms, the maps, the bosses' looks and several of the guards.
 - Tested by robots only: the seven fights, the loot, the runes, the doors, the 5 quests (completed with a command, handed in), the special items. Not tested yet: a group of real players, so the difficulty may need tuning.
 - What is not exact: 24 jewelcrafting plans were left out (they come with the professions extension of version 2l, like the cabbage of the salad recipe).
@@ -159,7 +155,6 @@ Version 2l was checked in the real game. This version fixes what was found there
 - **Peroth'arn** only comes once Ursol is dead. When he throws his dirks and his shield is broken, disarm him: he becomes vulnerable.
 - 28 quests, 162 items, with their special effects.
 
-- **Coming from any older version:** copy the new module folder over the old one, **run CMake again and rebuild, run `INSTALLER-CARTES.bat` again** (the raid has its own server maps), then give every player the 3 patches. The database updates itself.
 - Seen in the real game: the entrance, the inside of the raid, all ten bosses in their places, the start of the fight against Karrsh.
 - Tested by robots only: the ten fights, the special effects of most items, and the 28 quests (taken, completed with their items given by a command, handed in). Not tested yet: a full raid of real players, so the difficulty may need tuning.
 - What is not exact: two quest characters (High Speaker Jam'wahli, Leni) and three quest objects (Sand-buried Silver Blade, Altar of Depths, Vine of Aln) stand where the quest texts say, not at Turtle's exact spot. Some chances of item effects are estimates.
@@ -181,7 +176,6 @@ Version 2l was checked in the real game. This version fixes what was found there
 
 **In the world:** 4 stable masters and 7 trainers of the Turtle zones do their job again, and 47 vendors sell 120 goods that were missing.
 
-- **Coming from any older version:** copy the new module folder over the old one, **run CMake again and rebuild**, then give every player the 3 patches. The database updates itself. No new server maps since December 27.
 - Tested by robots with this version's database: the abilities of the bosses changed here, the key, the orb, the gate, Pa'dal, the 72 quests (taken, completed, handed in), the stables, trainers and vendors. Not tested yet: a full raid of real players, so the difficulty may need tuning.
 - What is not exact: some values are estimates, marked "estimated" in the code. 18 of the 38 new set bonuses work; the others have no equivalent yet. The last step to the Scepter goes through Naxxramas, which is level 80 in 3.3.5: this is why the orb also opens after the King.
 - Thanks to **Thorsten42** (https://github.com/Thorsten42/vmangos, GPL-2.0): these fights, places and repairs follow his research, written again for AzerothCore.
@@ -191,7 +185,6 @@ Version 2l was checked in the real game. This version fixes what was found there
 - Minimap: some squares still showed the old 3.3.5 drawing, although the ground itself was repaired (near Powder Town in Stonetalon, for example). 317 minimap images are corrected. Straight cuts in the minimap of the two continents went from 1080 to 10; none of the 10 can be repaired without drawing something that is not on the ground.
 - Seen in the game: the minimap near Powder Town. The other places were checked in the images.
 - Tested again by robots in this version's database: all 33 entrances and exits of the module, the Translocation Orbs, "Teleport: Alah'Thalas" and "Portal: Alah'Thalas" (cast, and the portal used), both stairs of the Scarlet Monastery Graveyard, the loot of the repaired bosses, the two companions.
-- **Coming from version 2e or any version 2 of December 27 or later:** copy the new module folder over the old one and give every player the 3 patches. No rebuild, no new server maps.
 
 ### Fixed in version 2e (December 29, 2026)
 
@@ -201,7 +194,6 @@ Version 2l was checked in the real game. This version fixes what was found there
 - Hyjal: shadows cut in a straight line. Razorfen Downs: small steps in the ground, up to 0.35 yd.
 - A straight cut that also exists on Turtle is kept as it is (Loch Modan, for example).
 - Seen in the game, with the HD client: the coast of Stonetalon, Moonwhisper Coast, Felwood, Tanaris, Gilneas, Badlands, Wetlands, Dun Morogh, Plaguewood, and the sea south of Gillijim's Isle without a crash. The other places were checked in the files. The crash fix was not tried with an ordinary client.
-- **Coming from version 2d or any other version 2:** copy the new module folder over the old one and give every player the 3 patches. No rebuild, no new server maps.
 
 ### Fixed in version 2d (December 28, 2026)
 
@@ -209,14 +201,12 @@ Version 2l was checked in the real game. This version fixes what was found there
 - Tanaris, Land's End Beach: the dark squares and straight cuts in the sand are gone. The same defect was searched on both continents: 2443 pieces of ground in 59 map tiles have Turtle's ground again, more than half of them under the sea. The lighting of the ground was also cut in a straight line between some pieces, in Tanaris and elsewhere: it now joins in 359 map tiles. The shape of the ground does not change. Six minimap tiles follow.
 - About 395 straight edges were left in 2d. They are repaired in 2e.
 - Seen in the game: the two icons, the open portal and both places in Tanaris. The other repaired places were checked in the files.
-- **Coming from a version 2 of December 27:** copy the new module folder over the old one (one new database file, added at the next start) and give every player the 3 patches. No rebuild, no new server maps.
 
 ### Added in version 2b (December 27, 2026)
 
-- **"Your login interface files are corrupt. Please reinstall the game."** Nothing is broken, do not reinstall. An ordinary `Wow.exe` refuses every changed login screen, and `patch-r.mpq` changes it. The new patcher makes a `WowTurtle.exe` that accepts it: start `WowTurtle.exe`, not `Wow.exe`. **If your `WowTurtle.exe` was made from an ordinary `Wow.exe`, make it again.** Made from the ChromieCraft HD `Wow.exe`, it comes out exactly the same as before.
+- **"Your login interface files are corrupt. Please reinstall the game."** Nothing is broken, do not reinstall. An ordinary `Wow.exe` refuses every changed login screen, and `patch-r.mpq` changes it. The new patcher makes a `WowTurtle.exe` that accepts it: start `WowTurtle.exe`, not `Wow.exe`. **If your `WowTurtle.exe` was made from an ordinary `Wow.exe`, double-click `INSTALLER.bat` again.** Made from the ChromieCraft HD `Wow.exe`, it comes out exactly the same as before.
 - Normal `patch-z.mpq`: 118 files of the character screens added. On an ordinary client the creation screen was all green and the character list gave a Lua error.
-- `client/CHECK_CLIENT.bat` is new: no Python needed, it only reads, and it says in English and French what is wrong and what to do.
-- **Coming from the first version 2 of December 27:** only the normal `patch-z.mpq` (not the HD one), the patcher, the checker and the guides are new. Nothing changes on the server.
+- `CHECK_CLIENT.bat`, in the `Turtle` folder, is new: no Python needed, it only reads, and it says in English and French what is wrong and what to do.
 - How it was checked: we have no original `Wow.exe`, so the "ordinary" one of our tests was rebuilt from the HD one. With it and a nearly original client, the game opened, and the creation and character screens were seen without the error. A Goblin was seen entering the world once.
 
 **How these fixes were checked**

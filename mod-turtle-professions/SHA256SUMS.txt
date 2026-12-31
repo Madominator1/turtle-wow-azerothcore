@@ -1,4 +1,4 @@
-6313ca352d93f2ea8d29ae71f3ac619c67326a27412333191add85642b2d065c *./README.md
+c202024c9b6696f771dddc6b264688d3746e32cf9a6e6f1f3e96d7bc229329be *./README.md
 892db2cdf4e0d95a13efa534a3cf0dfa3f8dcd755e3065f679d0bf27ba3beef6 *./conf/mod_turtle_professions.conf.dist
 f65b53d0770f833500a5bb866744e814f43b81e2a5eecc83edd67d88fc6b1cd9 *./data/sql/db-world/mod_turtle_professions_000_object_looks.sql
 7fb649ec97cf7445e89e2cc14cc855ecc4d9e7addb502bd6cfe5d71211e7a157 *./data/sql/db-world/mod_turtle_professions_001_spells.sql

@@ -6,6 +6,12 @@ Contenu Turtle WoW pour AzerothCore 3.3.5a : **nouvelles zones, PNJ, quêtes, ob
 
 **Installation simple, une page : INSTALLATION.txt.** Le reste de ce fichier, ce sont les détails.
 
+## Mise à jour depuis n'importe quelle version
+
+**Serveur :** ferme-le, remplace les dossiers dans `modules`, lance CMake, compile, et relance `INSTALLER-CARTES.bat`. La base se met à jour toute seule.
+
+**Joueurs :** remettez le nouveau `PLAYER.zip` dans le dossier du jeu et double-cliquez encore sur `INSTALLER.bat`.
+
 ## Nouveau dans la version 2
 
 | Raid ou donjon | Pour qui | Entrée | Boss |
@@ -19,7 +25,6 @@ Contenu Turtle WoW pour AzerothCore 3.3.5a : **nouvelles zones, PNJ, quêtes, ob
 - **La Tour demande sa clé** (Upper Karazhan Tower Key), comme chez Turtle : les quêtes « The Key to Karazhan » commencent avec Lord Ebonlocke, à Darkshire. `TurtleContent.KarazhanTowerKey = 0` enlève cette règle. Les Lower Halls n'ont pas besoin de clé. Les deux raids ont un verrou de 5 jours.
 - L'orbe rouge à côté de l'échiquier mène à la Rock of Desolation. Il s'ouvre pour tout le raid avec le Scepter of Medivh, ou quand le Roi est mort. Lord Blackwald II arrive quand le Dark Rider Champion est mort. Moroes est amical : parle-lui quand les 4 autres boss sont morts.
 - Les boss ont les sorts, les minuteries, les dégâts et les immunités de Turtle (C++ dans `src\bosses`). Quêtes, butin, voix et musiques compris.
-- **Tu avais la version 1 :** recompile, relance `INSTALLER-CARTES.bat`, donne les nouveaux patchs à chaque joueur. La base se met à jour toute seule (seulement des fichiers en plus).
 
 ### Corrigé le 27 décembre 2026
 
@@ -29,14 +34,13 @@ Contenu Turtle WoW pour AzerothCore 3.3.5a : **nouvelles zones, PNJ, quêtes, ob
 - Felstrider Retreat : de l'herbe et des fleurs au lieu des algues. Huit autres groupes de petites plantes au sol avaient la même erreur, et 15 de plus avaient des plantes de remplacement ou rien : ils ont tous les plantes de Turtle.
 - Musique : environ 200 endroits jouent la musique et l'ambiance de Turtle. Beaucoup de zones de Turtle étaient muettes, ou jouaient la musique d'un endroit de 3.3.5 qui a le même numéro (les vieilles notes du README qui disent « zone music left out » ne sont plus vraies). C'est pour ça que `patch-y.mpq` est beaucoup plus gros.
 - Minicarte : Ursan Heights et environ 200 autres tuiles, et 15 bâtiments ou donjons, montrent le même dessin que Turtle. Dans l'armurerie du Scarlet Monastery, certaines salles restent noires ou rayées : chez Turtle aussi, leurs dessins manquent ou viennent d'autres salles.
-- Entrées de donjon et passages entre zones : une table du client (AreaTrigger) était dans le mauvais ordre dans les premières constructions de la version 2 ; marcher dans certaines entrées ne faisait rien. C'est réparé ; remplacez patch-y.mpq.
+- Entrées de donjon et passages entre zones : une table du client (AreaTrigger) était dans le mauvais ordre dans les premières constructions de la version 2 ; marcher dans certaines entrées ne faisait rien. C'est réparé.
 - Butin : six boss de donjon, dont l'Armory Quartermaster Daghelm, donnent leurs objets de Turtle. Ils ne donnaient rien d'utile. Les mauvais objets sont partis aussi : quelques boss et quêtes donnaient un objet de niveau 80 de 3.3.5 qui a le même numéro que celui de Turtle, et 14 quêtes d'échange redonnaient la même pièce.
 - 237 objets ont retrouvé leurs bonus de Turtle (critique, toucher, esquive, parade, blocage, hâte, pénétration d'armure), écrits en cotes de 3.3.5 qui valent la même chose au niveau 60.
 - Deux petits compagnons se trouvent de nouveau : Skitterweb Hatchling et Araxxna's Hatchling.
 - Maîtres de vol : Slickwick Oil Rig, Ironforge Airfields et Gnomeregan Reclamation ont leurs trajets. Comme dans le jeu d'origine, un point de vol n'apparaît qu'après y être allé. **Pour Tel'Abim : parle une fois à son maître de vol, Tezzin ; le vol depuis Gadgetzan apparaît ensuite.**
 - Le bateau d'Auberdine vers Alah'Thalas s'arrête maintenant l'avant contre le quai ouest : on monte et on descend en marchant, sans sauter. Il touche encore un peu le quai en arrivant et en partant, comme les bateaux d'origine de ce port (la place de Turtle est prise par le bateau de l'Exodar de 3.3.5).
 - Hauts-elfes : leur propre décor à l'écran de choix du personnage. Les noms au hasard marchent pour les hauts-elfes et les gobelins (les noms de Turtle ; il n'y en a que six pour les gobelins).
-- **Tu avais la version 2 du 25 ou du 26 décembre :** copie le nouveau dossier du module par-dessus l'ancien (nouveaux fichiers de base de données), donne les 3 nouveaux patchs à chaque joueur et relance `INSTALLER-CARTES.bat`. Pas besoin de recompiler.
 - **Client :** celui qu'on conseille reste le client 3.3.5a HD 32 bits de ChromieCraft. Un client 3.3.5a ordinaire s'ouvre maintenant aussi, mais seulement avec `WowTurtle.exe` ; ce qui y reste mauvais est dans les limites connues.
 
 ### Nouveau dans la version 2q (31 décembre 2026)
@@ -44,7 +48,6 @@ Contenu Turtle WoW pour AzerothCore 3.3.5a : **nouvelles zones, PNJ, quêtes, ob
 Cette version remplace la 2p.
 
 - **Corrigé : les hauts elfes n'avaient pas de talents.** Leur fenêtre de talents montrait seulement les glyphes, pour toutes les classes. Tous les arbres sont là maintenant. Les autres races n'étaient pas touchées. Les points déjà enregistrés n'ont jamais été perdus.
-- **Mise à jour depuis la 2p :** donne le nouveau `patch-y.mpq` à chaque joueur. Le serveur ne change pas.
 
 ### Nouveau dans la version 2p (30 décembre 2026)
 
@@ -56,7 +59,6 @@ Cette version remplace la 2o.
 - **Corrigé :** une page du livre de jardinage montrait les lettres \n au lieu de changer de ligne.
 - **Corrigé :** le Libram of the Resolute fonctionne de nouveau. Les métiers avaient enlevé son sort.
 - **Limite :** une créature du jeu d'origine que Turtle a enlevée ne revient pas quand sa région est éteinte.
-- **Mise à jour :** copie les 3 dossiers, relance CMake, recompile et donne les nouveaux patchs à chaque joueur. Les fichiers de cartes sont les mêmes que dans la 2n.
 
 ### Nouveau dans la version 2o (30 décembre 2026)
 
@@ -70,7 +72,6 @@ Cette version remplace la 2n. Des robots ont pris les quêtes Turtle au vrai don
 - **Personnages et objets :** les personnages en double sont partis, des personnages, gardes et pièces manquants sont revenus, et le jukebox et les radios jouent.
 - **Métiers :** Pietro Paraveno vend ses patrons, et les sacs ont la bonne catégorie.
 - **Limite connue :** 40 ensembles d'armure de Turtle (641 à 680) n'ont pas encore leur bonus d'ensemble.
-- **Mise à jour :** copie les deux dossiers, relance CMake, recompile et donne les nouveaux patchs à chaque joueur. Les fichiers de cartes sont les mêmes que dans la 2n.
 
 ### Nouveau dans la version 2n (30 décembre 2026)
 
@@ -84,12 +85,10 @@ La version 2l a été regardée dans le vrai jeu. Celle-ci corrige ce qui a ét�
 - **Les maîtres des métiers** proposent leurs leçons et leurs articles, plus la remise à zéro des talents.
 - **Ostarius et Timbermaw Hold :** un portail ou un appareil fermé disparaît vraiment. Certains restaient jusqu'à la fin de leur temps, même après le combat.
 - **Vu dans le jeu :** les fenêtres des métiers et leurs maîtres, les arbres, la tente, le bateau de pêche, le bac et toutes les étapes des cinq plantes, le zeppelin aux deux quais, tout le combat d'Ostarius, le combat de Kronn à Timbermaw Hold avec ses portails du rêve, la salle de Bael Modan. Les quêtes du début à la fin et les 323 recettes ont été vérifiées par des robots.
-- **Tu avais la 2m :** seuls `patch-y.mpq`, le vérificateur du client et les guides sont nouveaux. Rien ne change sur le serveur.
-- **Tu avais une version plus ancienne, même la 2l :** copie les deux dossiers, relance CMake, recompile, réinstalle les fichiers de cartes (INSTALLER-CARTES ou install_maps.py) et donne les nouveaux patchs à chaque joueur.
 
 ### Nouveau dans la version 2l (30 décembre 2026)
 
-**Le zip a maintenant un deuxième dossier, `mod-turtle-professions` : les métiers de Turtle, au choix.** Copie-le aussi dans `modules`, à côté de celui-ci.
+**Un deuxième dossier, `mod-turtle-professions` : les métiers de Turtle, au choix.** Copie-le aussi dans `modules`, à côté de celui-ci.
 
 - **Joaillerie :** les maîtres, plans et recettes de Turtle, avec la gemmologie et l'orfèvrerie. La joaillerie de 3.3.5 reste aussi.
 - **Survie :** maîtres, environ 1 000 arbres à couper en même temps (3 000 endroits), tentes, bateaux et pièges de pêche.
@@ -105,7 +104,6 @@ La version 2l a été regardée dans le vrai jeu. Celle-ci corrige ce qui a ét�
 - Les créatures et objets de Turtle reviennent après le même temps que chez Turtle. Les créatures de 3.3.5 ne changent pas. Plusieurs lanceurs de sorts ne lancent plus sans arrêt.
 - High Speaker Jam'wahli et deux boss de Timbermaw donnent le butin qui manquait.
 - **Comment ça a été vérifié :** par des robots sur un serveur d'essai : 64 des 65 quêtes du début à la fin, tout le combat d'Ostarius, les 323 recettes des métiers, les arbres, tentes, bateaux, pièges, le chou et les trois boutons. La 65e quête, « Training the Beast », demande un chasseur humain, que ce module n'a pas.
-- **Tu avais une version plus ancienne :** copie les deux dossiers, relance CMake, recompile et donne les nouveaux patchs à chaque joueur. Réinstalle les fichiers de cartes : la 2n en a de nouveaux.
 
 ### Nouveau dans la version 2k (29 décembre 2026)
 
@@ -113,14 +111,13 @@ La version 2l a été regardée dans le vrai jeu. Celle-ci corrige ce qui a ét�
 
 | Quoi | Windows | Linux, macOS |
 |---|---|---|
-| Faire `WowTurtle.exe` | `PATCHER_WowTurtle.bat` | `python3 TurtlePatcher.py /chemin/du/jeu` |
-| Vérifier un client | `CHECK_CLIENT.bat` | `python3 CheckClient.py /chemin/du/jeu` |
+| Installer les fichiers du jeu | `INSTALLER.bat` | `python3 Turtle/installer.py` |
+| Vérifier un client | `Turtle\CHECK_CLIENT.bat` | `python3 Turtle/CheckClient.py /chemin/du/jeu` |
 | Installer les cartes du serveur | `INSTALLER-CARTES.bat` | `python3 install_maps.py /chemin/de/Data` |
 | Enlever les cartes du serveur | `ANNULER-CARTES.bat` | `python3 install_maps.py --undo /chemin/de/Data` |
 
 - Il faut Python 3.6 ou plus récent, et rien d'autre.
 - Ils ont été comparés à ceux de Windows sur un PC Windows : même `WowTurtle.exe` à l'octet près, mêmes verdicts sur 24 clients bons ou abîmés, mêmes cartes installées et enlevées. Ils n'ont pas encore été lancés sur un vrai Linux ou macOS : dis-nous si quelque chose ne va pas.
-- **Tu avais la version 2j :** rien d'autre n'est nouveau. Pas de recompilation, mêmes patchs, mêmes cartes, même base de données.
 
 ### Nouveau dans la version 2j (29 décembre 2026)
 
@@ -134,7 +131,6 @@ La version 2l a été regardée dans le vrai jeu. Celle-ci corrige ce qui a ét�
 
 **Réparé dans tout le monde :** les créatures du monde d'origine utilisent maintenant des pouvoirs qu'elles ne pouvaient jamais payer (Sunder Armor des Spitefin Murloc, Backstab des Defias Smuggler et environ 250 autres), comme sur Turtle. Douze lanceurs de sorts de Turtle ne répètent plus un seul sort si vite que leurs autres sorts ne partaient jamais.
 
-- **Tu avais n'importe quelle version d'avant :** copie le nouveau dossier du module par-dessus l'ancien, **relance CMake et recompile, relance `INSTALLER-CARTES.bat`** (le donjon a ses propres cartes du serveur), puis donne les 3 patchs à chaque joueur. La base se met à jour toute seule.
 - Vu dans le vrai jeu : la grille avec et sans la clé, l'entrée, l'écran de chargement, les salles, les cartes, l'allure des boss et de plusieurs gardes.
 - Essayé par des robots seulement : les sept combats, le butin, les runes, les portes, les 5 quêtes (finies par une commande, puis rendues), les objets spéciaux. Pas encore essayé : un groupe de vrais joueurs ; la difficulté sera peut-être à ajuster.
 - Ce qui n'est pas exact : 24 plans de joaillerie sont laissés de côté (pas de joaillerie dans le module). La nouvelle recette de salade s'apprend, mais son chou ne pousse encore nulle part.
@@ -150,7 +146,6 @@ La version 2l a été regardée dans le vrai jeu. Celle-ci corrige ce qui a ét�
 - **Peroth'arn** vient seulement quand Ursol est mort. Quand il lance ses poignards et que son bouclier est brisé, désarme-le : il devient vulnérable.
 - 28 quêtes, 162 objets, avec leurs effets spéciaux.
 
-- **Tu avais n'importe quelle version d'avant :** copie le nouveau dossier du module par-dessus l'ancien, **relance CMake et recompile, relance `INSTALLER-CARTES.bat`** (le raid a ses propres cartes du serveur), puis donne les 3 patchs à chaque joueur. La base se met à jour toute seule.
 - Vu dans le vrai jeu : l'entrée, l'intérieur du raid, les dix boss à leur place, le début du combat contre Karrsh.
 - Essayé par des robots seulement : les dix combats, les effets spéciaux de la plupart des objets, et les 28 quêtes (prises, finies avec les objets donnés par une commande, rendues). Pas encore essayé : un raid complet de vrais joueurs ; la difficulté sera peut-être à ajuster.
 - Ce qui n'est pas exact : deux personnages de quête (High Speaker Jam'wahli, Leni) et trois objets de quête (Sand-buried Silver Blade, Altar of Depths, Vine of Aln) sont là où les textes des quêtes le disent, pas à la place exacte de Turtle. Certaines chances d'effets d'objets sont estimées.
@@ -172,7 +167,6 @@ La version 2l a été regardée dans le vrai jeu. Celle-ci corrige ce qui a ét�
 
 **Dans le monde :** 4 maîtres d'écurie et 7 entraîneurs des zones de Turtle refont leur travail, et 47 marchands vendent 120 marchandises qui manquaient.
 
-- **Tu avais n'importe quelle version d'avant :** copie le nouveau dossier du module par-dessus l'ancien, **relance CMake et recompile**, puis donne les 3 patchs à chaque joueur. La base se met à jour toute seule. Pas de nouvelles cartes du serveur depuis le 27 décembre.
 - Essayé par des robots avec la base de cette version : les pouvoirs des boss changés ici, la clé, l'orbe, la porte, Pa'dal, les 72 quêtes (prises, finies, rendues), les écuries, les entraîneurs et les marchands. Pas encore essayé : un raid complet de vrais joueurs ; la difficulté sera peut-être à ajuster.
 - Ce qui n'est pas exact : certaines valeurs sont estimées, marquées « estimated » dans le code. 18 des 38 nouveaux bonus d'ensemble marchent ; les autres n'ont pas encore d'équivalent. La dernière étape du sceptre passe par Naxxramas, de niveau 80 en 3.3.5 : c'est pour ça que l'orbe s'ouvre aussi après le Roi.
 - Merci à **Thorsten42** (https://github.com/Thorsten42/vmangos, GPL-2.0) : ces combats, ces places et ces réparations suivent ses recherches, réécrites pour AzerothCore.
@@ -182,7 +176,6 @@ La version 2l a été regardée dans le vrai jeu. Celle-ci corrige ce qui a ét�
 - Minicarte : des carrés montraient encore l'ancien dessin du 3.3.5, même si le sol était réparé (près de Powder Town dans les Serres-Rocheuses, par exemple). 317 images de minicarte sont corrigées. Les coupures droites dans la minicarte des deux continents passent de 1080 à 10 ; ces 10 ne peuvent pas être réparées sans dessiner quelque chose qui n'est pas au sol.
 - Vu dans le jeu : la minicarte près de Powder Town. Les autres endroits ont été vérifiés dans les images.
 - Essayé de nouveau par des robots avec la base de cette version : les 33 entrées et sorties du module, les orbes de translocation, « Teleport: Alah'Thalas » et « Portal: Alah'Thalas » (sorts lancés, portail utilisé), les deux escaliers du cimetière du Monastère écarlate, le butin des boss réparés, les deux compagnons.
-- **Tu avais la version 2e ou une version 2 du 27 décembre ou après :** copie le nouveau dossier du module par-dessus l'ancien et donne les 3 patchs à chaque joueur. Pas besoin de recompiler ni de refaire les cartes.
 
 ### Corrigé dans la version 2e (29 décembre 2026)
 
@@ -192,7 +185,6 @@ La version 2l a été regardée dans le vrai jeu. Celle-ci corrige ce qui a ét�
 - Hyjal : des ombres coupées en ligne droite. Razorfen Downs : de petites marches dans le sol, 32 cm au plus.
 - Une coupure droite qui existe aussi chez Turtle reste comme elle est (Loch Modan, par exemple).
 - Vu dans le jeu, avec le client HD : la côte des Serres-Rocheuses, Moonwhisper Coast, Felwood, Tanaris, Gilneas, Badlands, Wetlands, Dun Morogh, Plaguewood, et la mer au sud de Gillijim's Isle sans plantage. Les autres endroits ont été vérifiés dans les fichiers. La correction du plantage n'a pas été essayée avec un client ordinaire.
-- **Tu avais la version 2d ou une autre version 2 :** copie le nouveau dossier du module par-dessus l'ancien et donne les 3 patchs à chaque joueur. Pas besoin de recompiler ni de refaire les cartes.
 
 ### Corrigé dans la version 2d (28 décembre 2026)
 
@@ -200,14 +192,12 @@ La version 2l a été regardée dans le vrai jeu. Celle-ci corrige ce qui a ét�
 - Tanaris, Land's End Beach : les carrés sombres et les coupures droites dans le sable sont partis. Le même défaut a été cherché sur les deux continents : 2443 morceaux de sol dans 59 tuiles ont retrouvé le sol de Turtle, plus de la moitié sous la mer. L'éclairage du sol était aussi coupé en ligne droite entre certains morceaux, à Tanaris et ailleurs : il raccorde maintenant dans 359 tuiles. La forme du sol ne change pas. Six tuiles de minicarte suivent.
 - Il restait environ 395 bords droits dans la 2d. Ils sont réparés dans la 2e.
 - Vu dans le jeu : les deux icônes, le portail ouvert et les deux endroits de Tanaris. Les autres endroits réparés ont été vérifiés dans les fichiers.
-- **Tu avais une version 2 du 27 décembre :** copie le nouveau dossier du module par-dessus l'ancien (un nouveau fichier de base de données, ajouté au prochain démarrage) et donne les 3 patchs à chaque joueur. Pas besoin de recompiler ni de refaire les cartes.
 
 ### Ajouté dans la version 2b (27 décembre 2026)
 
-- **« Your login interface files are corrupt. Please reinstall the game. »** Rien n'est cassé, ne réinstalle pas. Un `Wow.exe` ordinaire refuse tout écran de connexion modifié, et `patch-r.mpq` le modifie. Le nouveau patcher fait un `WowTurtle.exe` qui l'accepte : lance `WowTurtle.exe`, pas `Wow.exe`. **Si ton `WowTurtle.exe` a été fait depuis un `Wow.exe` ordinaire, refais-le.** Fait depuis le `Wow.exe` HD de ChromieCraft, il est exactement le même qu'avant.
+- **« Your login interface files are corrupt. Please reinstall the game. »** Rien n'est cassé, ne réinstalle pas. Un `Wow.exe` ordinaire refuse tout écran de connexion modifié, et `patch-r.mpq` le modifie. Le nouveau patcher fait un `WowTurtle.exe` qui l'accepte : lance `WowTurtle.exe`, pas `Wow.exe`. **Si ton `WowTurtle.exe` a été fait depuis un `Wow.exe` ordinaire, double-clique encore sur `INSTALLER.bat`.** Fait depuis le `Wow.exe` HD de ChromieCraft, il est exactement le même qu'avant.
 - `patch-z.mpq` normal : 118 fichiers des écrans de personnages ajoutés. Sur un client ordinaire, l'écran de création était tout vert et la liste des personnages donnait une erreur Lua.
-- `client\CHECK_CLIENT.bat` est nouveau : pas besoin de Python, il lit seulement, et il dit en français et en anglais ce qui ne va pas et quoi faire.
-- **Tu avais la première version 2 du 27 décembre :** seuls le `patch-z.mpq` normal (pas le HD), le patcher, le vérificateur et les guides sont nouveaux. Rien ne change au serveur.
+- `CHECK_CLIENT.bat`, dans le dossier `Turtle`, est nouveau : pas besoin de Python, il lit seulement, et il dit en français et en anglais ce qui ne va pas et quoi faire.
 - Comment ça a été vérifié : nous n'avons pas de `Wow.exe` d'origine ; le « ordinaire » de nos essais a été refait depuis le HD. Avec lui et un client presque d'origine, le jeu s'est ouvert, et les écrans de création et de choix ont été vus sans l'erreur. Un Goblin a été vu entrer dans le monde une fois.
 
 **Comment ces corrections ont été vérifiées**

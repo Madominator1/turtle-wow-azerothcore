@@ -1,6 +1,6 @@
 # mod-turtle-professions
 
-Optional extension of **mod-turtle-content**: the professions of Turtle WoW, for AzerothCore 3.3.5a. It needs mod-turtle-content (same version) and the same 3 client patches: nothing more for the players.
+Optional extension of **mod-turtle-content**: the professions of Turtle WoW, for AzerothCore 3.3.5a. It needs mod-turtle-content (same version) and the players need nothing more than `PLAYER.zip`.
 
 *(Français plus bas.)*
 
@@ -43,7 +43,7 @@ Thanks to **Thorsten42** (https://github.com/Thorsten42/vmangos, GPL-2.0) and to
 
 # En français
 
-Extension facultative de **mod-turtle-content** : les métiers de Turtle WoW, pour AzerothCore 3.3.5a. Il faut mod-turtle-content (même version) et les mêmes 3 patchs : rien de plus pour les joueurs.
+Extension facultative de **mod-turtle-content** : les métiers de Turtle WoW, pour AzerothCore 3.3.5a. Il faut mod-turtle-content (même version) et les joueurs ont seulement besoin de `PLAYER.zip`.
 
 ## Allumer ou éteindre un métier
 

@@ -1,6 +1,6 @@
 # mod-turtle-shop
 
-Optional extension of **mod-turtle-content**: the shop of Turtle WoW, for AzerothCore 3.3.5a. It needs mod-turtle-content (same version) and the same 3 client patches.
+Optional extension of **mod-turtle-content**: the shop of Turtle WoW, for AzerothCore 3.3.5a. It needs mod-turtle-content (same version) and the players need nothing more than `PLAYER.zip`.
 
 Players pay with **gold, reputation or quests**. There is no real money anywhere in this module.
 
@@ -53,7 +53,7 @@ Stop the server, run the files of `sql_rollback` on `acore_world` from the last 
 
 # En français
 
-Extension facultative de **mod-turtle-content** : la boutique de Turtle WoW, pour AzerothCore 3.3.5a. Il faut mod-turtle-content (même version) et les mêmes 3 patchs.
+Extension facultative de **mod-turtle-content** : la boutique de Turtle WoW, pour AzerothCore 3.3.5a. Il faut mod-turtle-content (même version) et les joueurs ont seulement besoin de `PLAYER.zip`.
 
 Les joueurs paient avec **de l'or, de la réputation ou des quêtes**. Il n'y a aucun argent réel dans ce module.
 
