@@ -235,40 +235,11 @@ Version 2l was checked in the real game. This version fixes what was found there
 - There is no portal from Alah'Thalas to Stormwind, as on Turtle: take the boat to Auberdine or the flight master.
 ---
 
-## 🧒 The 5-year-old version
+## Install
 
-Think of your game as a Lego house. This module is a big Lego box that adds new lands and two new heroes, the **Goblin** and the **High Elf**.
-
-1. **The kitchen (the server)** gets the module and the map files.
-2. **Every player's room (the client)** gets 3 little files (`patch-y`, `patch-z`, `patch-r`).
-3. **The little wizard** (`PATCHER_WowTurtle.bat`) makes a *copy* of the game called `WowTurtle.exe` that can show the High Elf without crashing. **Your real game is never touched.** Don't like it? Throw the copy away. 🗑️
-
-## Install (in this order)
-
-### 1. Every player — the client
-1. Copy `client/patch-y.mpq`, `client/patch-z.mpq` and `client/patch-r.mpq` into the `Data` folder of the client (replace the old ones; keep a copy first). **Do not rename them** — the game loads patches in alphabetical order. If your client already has a `patch-x.mpq` (HD skies, about 90 MB), take the `patch-z.mpq` from `client/OPTION-CLIENT-HD` instead.
-2. Delete the client's `Cache` folder.
-3. Copy `client/WowTurtle_patcher/PATCHER_WowTurtle.bat` and `TurtlePatcher.ps1` next to `Wow.exe` (the game folder, not `Data`) and double-click the `.bat`. Linux: `python3 client/WowTurtle_patcher/TurtlePatcher.py /path/to/game`. You must see a green **"OK: WowTurtle.exe created"**. Always start the game with **`WowTurtle.exe`**: an ordinary `Wow.exe` says "Your login interface files are corrupt" with our patches.
-4. Optional: copy the 2 files `client/CHECK_CLIENT.bat` and `client/CheckClient.ps1` next to `Wow.exe` and double-click the `.bat`. Linux: `python3 client/CheckClient.py /path/to/game`. It changes nothing in the game. Green = good, yellow = look at it, red = fix it. It writes `CHECK_CLIENT_REPORT.txt`, without your name or folders, to send if you ask for help.
+One page: **INSTALL.txt**. The server takes `SERVER.zip`, each player takes `PLAYER.zip`.
 
 **How the patcher works (simple):** the original `Wow.exe` has a small drawer that only holds 22 races. The High Elf is race number 23, has no room, and the game crashes on the character-creation screen. The patcher makes `WowTurtle.exe`, a copy of `Wow.exe` with a bigger drawer (64 races). It checks every byte first; if your `Wow.exe` is not the expected 3.3.5a build 12340 (32-bit) it stops and changes nothing. `Wow.exe` is never modified; to remove everything, delete `WowTurtle.exe`. It also removes the signature check of the login and character screens, which `patch-r.mpq` changes; the `Wow.exe` of the ChromieCraft HD client has no such check. With that HD client, only *creating* a High Elf needs `WowTurtle.exe`. With an ordinary client, `WowTurtle.exe` is always needed. The 64-bit client is not patched.
-
-### 2. The server — map data (worldserver stopped)
-The map data is **ready-made**: nothing to rebuild. You need about 3 GB free, plus room for the backup.
-1. Double-click `server-data\INSTALLER-CARTES.bat`. It looks for your server's `Data` folder (the one with `maps`, `vmaps`, `mmaps`, `dbc`); if it cannot find it, paste it. It backs up every file it replaces, then copies the maps.
-2. To go back: `server-data\ANNULER-CARTES.bat`.
-3. Linux: stop the server, then `python3 server-data/install_maps.py /path/to/Data` (the `DataDir` of your `worldserver.conf`). To go back: the same with `--undo`. It also backs up every file it replaces.
-
-The data is made for AzerothCore 3.3.5a as of December 2026 (vmaps 4.8). If your server reports a wrong vmap or mmap version at startup, your AzerothCore is too old or too new for it.
-
-### 3. The server — module
-1. Copy this folder to `azerothcore-wotlk/modules/mod-turtle-content`. For Turtle's professions, also copy `mod-turtle-professions` to `azerothcore-wotlk/modules/mod-turtle-professions`.
-2. **Re-run CMake and rebuild the core** (the module has C++ files: loader, world, bosses and `mod_turtle_content_races.cpp`).
-3. Copy `conf/mod_turtle_content.conf.dist` next to your other module configs (optional, defaults are fine).
-4. **Back up `acore_world`**, then start the worldserver. The AzerothCore updater applies every file of `data/sql/db-world/` by itself (`Updates.EnableDatabases` must include the world database, which is the default).
-5. In `Server.log` you should see the `mod_turtle_…` updates applied and: `mod-turtle-content: … creatures and … gameobjects from Turtle WoW are loaded`.
-
-**Rollback:** restore your database backup, remove the module folder, restore the backed-up `Data` folders and the old `patch-*.mpq`. Undo scripts for each SQL are in `sql_rollback/` (never applied automatically); delete the matching `mod_turtle_…` rows from the `updates` table too.
 
 ## 🧝 The two new races
 
@@ -309,18 +280,12 @@ data/sql/db-world/        auto-applied by AzerothCore
   mod_turtle_001_... and up            zones, dungeons, quests
   mod_turtle_950_... and up            Goblin and High Elf, crafts, mounts, final fixes
 sql_rollback/             undo files (manual)
-client/patch-y.mpq        client patch: terrain, buildings, map art and the client tables (DBFilesClient)
-client/patch-z.mpq        client patch: fixes, map work, race tables (loads after patch-y)
-client/patch-r.mpq        client patch: character-creation screen for the two new races, Kalimdor map tile with Blackstone Island
-client/WowTurtle_patcher/ makes WowTurtle.exe (High Elf creation, and the login screen on an ordinary Wow.exe)
-client/CHECK_CLIENT.bat   checks a client, read-only (needs CheckClient.ps1 next to it; Linux: CheckClient.py)
-client/OPTION-CLIENT-HD/  patch-z.mpq for clients that already have patch-x.mpq (HD skies)
 server-data/              ready-made maps, vmaps, mmaps + INSTALLER-CARTES.bat / ANNULER-CARTES.bat (Linux: install_maps.py)
 src/                      C++ (loader, startup report, races, boss and zone scripts)
 conf/                     module config
 docs/ZONES.md             status of every zone
 docs/zones/*.md           per-zone detail: what was moved, held back, substituted
-tools/turtle2ac/          the converter that generates data/ and client/
+tools/turtle2ac/          the converter that generates data/ and the client patches
 ```
 
 ## Reserved IDs

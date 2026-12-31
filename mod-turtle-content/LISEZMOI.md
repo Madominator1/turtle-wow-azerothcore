@@ -224,38 +224,11 @@ La version 2l a été regardée dans le vrai jeu. Celle-ci corrige ce qui a ét�
 - Le chemin des Maleterres de l'Est vers les Terres fantômes est ouvert. Turtle le bloque avec un arbre parce qu'il n'a pas les Terres fantômes ; 3.3.5 les a. C'est une différence voulue avec Turtle.
 - Serres-Rocheuses, près de Powder Town : les carrés bruns unis ont retrouvé le sol de Turtle. 161 morceaux de sol réparés dans 26 tuiles de carte.
 - Il n'y a pas de portail d'Alah'Thalas vers Stormwind, comme chez Turtle : prends le bateau vers Auberdine ou le maître de vol.
-## 🧒 Explication pour un enfant de 5 ans
-Ton jeu est une maison de Lego. Ce module est une grande boîte de Lego avec de nouvelles terres et deux nouveaux héros : le **Goblin** et le **Haut-elfe**.
-1. **La cuisine (le serveur)** reçoit le module et les fichiers de cartes.
-2. **La chambre de chaque joueur (le client)** reçoit 3 petits fichiers (`patch-y`, `patch-z`, `patch-r`).
-3. **Le petit magicien** (`PATCHER_WowTurtle.bat`) fait une **copie** du jeu, `WowTurtle.exe`, qui sait montrer le Haut-elfe sans planter. **Ton vrai jeu n'est jamais abîmé.** Pas content ? Tu jettes la copie. 🗑️
+## Installation
 
-## Installation (dans cet ordre)
-
-### 1. Chaque joueur — le client
-1. Copie `client\patch-y.mpq`, `patch-z.mpq` et `patch-r.mpq` dans le dossier **`Data`** du client (remplace les anciens, garde une copie avant). **Ne les renomme pas** : le jeu charge les patchs par ordre alphabétique. Si ton client a déjà un `patch-x.mpq` (ciels HD, environ 90 Mo), prends plutôt le `patch-z.mpq` de `client\OPTION-CLIENT-HD`.
-2. Supprime le dossier **`Cache`** du client.
-3. Copie `client\WowTurtle_patcher\PATCHER_WowTurtle.bat` et `TurtlePatcher.ps1` **à côté de `Wow.exe`** (dossier du jeu, pas `Data`), puis double-clique sur le `.bat`. Linux : `python3 client/WowTurtle_patcher/TurtlePatcher.py /chemin/du/jeu`. Tu dois voir un message vert **« OK : WowTurtle.exe créé »**. Lance toujours le jeu avec **`WowTurtle.exe`** : avec nos patchs, un `Wow.exe` ordinaire dit « Your login interface files are corrupt ».
-4. Facultatif : copie les 2 fichiers `client\CHECK_CLIENT.bat` et `client\CheckClient.ps1` à côté de `Wow.exe`, puis double-clique sur le `.bat`. Linux : `python3 client/CheckClient.py /chemin/du/jeu`. Il ne change rien dans le jeu. Vert = bon, jaune = à regarder, rouge = à corriger. Il écrit `CHECK_CLIENT_REPORT.txt`, sans ton nom ni tes dossiers, à envoyer si tu demandes de l'aide.
+Une page : **INSTALLATION.txt**. Le serveur prend `SERVER.zip`, chaque joueur prend `PLAYER.zip`.
 
 **Comment marche le patcher ?** Le `Wow.exe` d'origine a un petit tiroir qui ne contient que 22 races. Le Haut-elfe est le numéro 23 : plus de place, le jeu plante à la création du personnage. Le patcher fabrique `WowTurtle.exe`, une copie avec un plus grand tiroir (64 races). Il vérifie chaque octet avant ; si ton `Wow.exe` n'est pas le bon (3.3.5a build 12340, 32 bits) il s'arrête sans rien changer. `Wow.exe` n'est **jamais** modifié ; pour tout enlever, supprime `WowTurtle.exe`. Il enlève aussi la vérification de signature des écrans de connexion et de personnages, que `patch-r.mpq` modifie ; le `Wow.exe` du client HD ChromieCraft ne l'a déjà plus. Avec ce client HD, seule la **création** d'un Haut-elfe demande `WowTurtle.exe`. Avec un client ordinaire, il faut toujours `WowTurtle.exe`. Le client 64 bits n'est pas patché.
-
-### 2. Le serveur — données de cartes (worldserver arrêté)
-Les cartes sont **toutes faites** : rien à reconstruire. Il faut environ 3 Go libres, plus la place de la sauvegarde.
-1. Double-clique sur `server-data\INSTALLER-CARTES.bat`. Il cherche le dossier `Data` de ton serveur (celui qui contient `maps`, `vmaps`, `mmaps`, `dbc`) ; s'il ne le trouve pas, colle-le. Il sauvegarde chaque fichier remplacé, puis copie les cartes.
-2. Pour revenir en arrière : `server-data\ANNULER-CARTES.bat`.
-3. Linux : arrête le serveur, puis `python3 server-data/install_maps.py /chemin/de/Data` (le `DataDir` de ton `worldserver.conf`). Pour revenir en arrière : la même chose avec `--undo`. Il sauvegarde aussi chaque fichier remplacé.
-
-Ces cartes sont faites pour les données d'AzerothCore 3.3.5a de décembre 2026 (vmaps 4.8). Si ton serveur dit au démarrage que les vmaps ou mmaps ont la mauvaise version, ton AzerothCore est trop vieux ou trop récent pour elles.
-
-### 3. Le serveur — le module
-1. Copie ce dossier dans `azerothcore-wotlk\modules\mod-turtle-content`.
-2. **Relance CMake et recompile** (le module contient du C++, dont `mod_turtle_content_races.cpp`).
-3. Copie `conf\mod_turtle_content.conf.dist` avec tes autres configs de modules (facultatif).
-4. **Sauvegarde `acore_world`**, puis démarre le worldserver : les SQL de `data\sql\db-world\` s'appliquent tout seuls.
-5. Dans `Server.log` : les mises à jour `mod_turtle_…` appliquées, puis `mod-turtle-content: … creatures and … gameobjects from Turtle WoW are loaded`.
-
-**Retour en arrière :** restaure ta sauvegarde de base, retire le dossier du module, remets les `Data` sauvegardés et les anciens `patch-*.mpq`. Des fichiers d'annulation sont dans `sql_rollback\`.
 
 ## 🧝 Les deux races
 | Race | Camp | Zone de départ |

@@ -34,7 +34,7 @@ Save, then type `.reload config` in the game or in the server window. No restart
 ## Install
 
 1. Server: copy the folder `mod-turtle-shop` into `modules`, next to `mod-turtle-content`. Run CMake, build, start: the database updates itself.
-2. Every player: copy the folder `addon\TurtleShop` into `Interface\AddOns` of the game.
+2. Every player: nothing to do, the addon is already in `PLAYER.zip`. It is also here, in `addon\TurtleShop`.
 3. In the game: type `/shop`, or press Escape and click the shop button.
 
 You do not want the shop? Do not copy these two folders.
@@ -85,7 +85,7 @@ Enregistre, puis tape `.reload config` dans le jeu ou dans la fenêtre du serveu
 ## Installer
 
 1. Serveur : copie le dossier `mod-turtle-shop` dans `modules`, à côté de `mod-turtle-content`. Relance CMake, compile, démarre : la base se met à jour toute seule.
-2. Chaque joueur : copie le dossier `addon\TurtleShop` dans `Interface\AddOns` du jeu.
+2. Chaque joueur : rien à faire, l'addon est déjà dans `PLAYER.zip`. Il est aussi ici, dans `addon\TurtleShop`.
 3. Dans le jeu : tape `/boutique`, ou appuie sur Échap et clique sur le bouton de la boutique.
 
 Tu ne veux pas de la boutique ? Ne copie pas ces deux dossiers.
